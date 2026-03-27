@@ -1,0 +1,15 @@
+{
+  "gt_entries": 769,
+  "gen_entries": 888,
+  "matched": 730,
+  "missed": 39,
+  "hallucinated": 158,
+  "precision": 0.8221,
+  "recall": 0.9493,
+  "f1": 0.8811,
+  "avg_page_offset": 2.16,
+  "exact_page_match": 0.0,
+  "structure_match": 0.0397,
+  "hallucination_rate": 0.1779,
+  "coverage": 0.9493
+}

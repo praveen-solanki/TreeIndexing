@@ -1,0 +1,4656 @@
+{
+  "_note": "Ground-truth TOC parsed from ['page_0004.json', 'page_0005.json', 'page_0006.json', 'page_0007.json', 'page_0008.json', 'page_0009.json', 'page_0010.json', 'page_0011.json', 'page_0012.json', 'page_0013.json', 'page_0014.json', 'page_0015.json', 'page_0016.json', 'page_0017.json', 'page_0018.json', 'page_0019.json', 'page_0020.json', 'page_0021.json', 'page_0022.json', 'page_0023.json', 'page_0024.json']",
+  "source_pages": [
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0004.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0005.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0006.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0007.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0008.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0009.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0010.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0011.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0012.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0013.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0014.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0015.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0016.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0017.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0018.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0019.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0020.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0021.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0022.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0023.json",
+    "/home/olj3kor/praveen/Vector_Less/Json_files_GT_TroubleShooting_Manual_IndraDrive_upto_MPx08_[Ed_08]/page_0024.json"
+  ],
+  "nodes": [
+    {
+      "title": "5.26 SBB3",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.27 SBB4",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.28 SBH",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.29 SH",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.30 SMM1",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.31 SMM2",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.32 SMM3",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.33 SMM4",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.34 SS1",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.35 SS1 ES",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.36 SS2",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.37 STO",
+      "start_index": 77,
+      "end_index": 77,
+      "nodes": []
+    },
+    {
+      "title": "5.38 VM Lb",
+      "start_index": 78,
+      "end_index": 78,
+      "nodes": []
+    },
+    {
+      "title": "5.39 VM LB",
+      "start_index": 78,
+      "end_index": 78,
+      "nodes": []
+    },
+    {
+      "title": "5.40 VM ZKS",
+      "start_index": 78,
+      "end_index": 78,
+      "nodes": []
+    },
+    {
+      "title": "6.1 Devices With Valid Firmware",
+      "start_index": 79,
+      "end_index": 79,
+      "nodes": []
+    },
+    {
+      "title": "6.2 Devices Without Valid Firmware",
+      "start_index": 79,
+      "end_index": 79,
+      "nodes": []
+    },
+    {
+      "title": "6.3 Error Messages When Booting the Devices",
+      "start_index": 79,
+      "end_index": 86,
+      "nodes": [
+        {
+          "title": "6.3.1 PLC ?",
+          "start_index": 79,
+          "end_index": 79,
+          "nodes": []
+        },
+        {
+          "title": "6.3.2 Stop PLC",
+          "start_index": 80,
+          "end_index": 80,
+          "nodes": []
+        },
+        {
+          "title": "6.3.3 Run PLC",
+          "start_index": 80,
+          "end_index": 80,
+          "nodes": []
+        },
+        {
+          "title": "6.3.4 Load New Safety ?",
+          "start_index": 80,
+          "end_index": 80,
+          "nodes": []
+        },
+        {
+          "title": "6.3.5 No IDN on MMC !",
+          "start_index": 80,
+          "end_index": 80,
+          "nodes": []
+        },
+        {
+          "title": "6.3.6 Load Par from MMC",
+          "start_index": 81,
+          "end_index": 81,
+          "nodes": []
+        },
+        {
+          "title": "6.3.7 End C29",
+          "start_index": 81,
+          "end_index": 81,
+          "nodes": []
+        },
+        {
+          "title": "6.3.8 new MMC activate",
+          "start_index": 81,
+          "end_index": 81,
+          "nodes": []
+        },
+        {
+          "title": "6.3.9 MMC not correct!",
+          "start_index": 81,
+          "end_index": 81,
+          "nodes": []
+        },
+        {
+          "title": "6.3.10 IBF not correct!",
+          "start_index": 82,
+          "end_index": 82,
+          "nodes": []
+        },
+        {
+          "title": "6.3.11 Firmware update ?",
+          "start_index": 82,
+          "end_index": 82,
+          "nodes": []
+        },
+        {
+          "title": "6.3.12 Update Error !",
+          "start_index": 82,
+          "end_index": 82,
+          "nodes": []
+        },
+        {
+          "title": "6.3.13 XXX Upd",
+          "start_index": 82,
+          "end_index": 82,
+          "nodes": []
+        },
+        {
+          "title": "6.3.14 ActLW Up",
+          "start_index": 83,
+          "end_index": 83,
+          "nodes": []
+        },
+        {
+          "title": "6.3.15 E FIP nf",
+          "start_index": 83,
+          "end_index": 83,
+          "nodes": []
+        },
+        {
+          "title": "6.3.16 E FIP CS",
+          "start_index": 83,
+          "end_index": 83,
+          "nodes": []
+        },
+        {
+          "title": "6.3.17 E Pge Sz",
+          "start_index": 83,
+          "end_index": 83,
+          "nodes": []
+        },
+        {
+          "title": "6.3.18 E MMC op",
+          "start_index": 84,
+          "end_index": 84,
+          "nodes": []
+        },
+        {
+          "title": "6.3.19 E MMC cl",
+          "start_index": 84,
+          "end_index": 84,
+          "nodes": []
+        },
+        {
+          "title": "6.3.20 E Adress",
+          "start_index": 84,
+          "end_index": 84,
+          "nodes": []
+        },
+        {
+          "title": "6.3.21 E Length",
+          "start_index": 84,
+          "end_index": 84,
+          "nodes": []
+        },
+        {
+          "title": "6.3.22 E ET SW",
+          "start_index": 85,
+          "end_index": 85,
+          "nodes": []
+        },
+        {
+          "title": "6.3.23 E MMC cp",
+          "start_index": 85,
+          "end_index": 85,
+          "nodes": []
+        },
+        {
+          "title": "6.3.24 E HW nok",
+          "start_index": 85,
+          "end_index": 85,
+          "nodes": []
+        },
+        {
+          "title": "6.3.25 E SW-VER",
+          "start_index": 86,
+          "end_index": 86,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "7.1 A0000 Communication phase 0",
+      "start_index": 87,
+      "end_index": 87,
+      "nodes": []
+    },
+    {
+      "title": "7.2 A0001 Communication phase 1",
+      "start_index": 87,
+      "end_index": 87,
+      "nodes": []
+    },
+    {
+      "title": "7.3 A0002 Communication phase 2",
+      "start_index": 88,
+      "end_index": 88,
+      "nodes": []
+    },
+    {
+      "title": "7.4 A0003 Communication phase 3",
+      "start_index": 89,
+      "end_index": 89,
+      "nodes": []
+    },
+    {
+      "title": "7.5 A0009 Automatic baud rate detection for SERCOS interface",
+      "start_index": 89,
+      "end_index": 89,
+      "nodes": []
+    },
+    {
+      "title": "7.6 A0010 Drive HALT",
+      "start_index": 90,
+      "end_index": 90,
+      "nodes": []
+    },
+    {
+      "title": "7.7 A0011 Safe torque off active",
+      "start_index": 90,
+      "end_index": 90,
+      "nodes": []
+    },
+    {
+      "title": "7.8 A0012 Control and power sections ready for operation",
+      "start_index": 91,
+      "end_index": 91,
+      "nodes": []
+    },
+    {
+      "title": "7.9 A0013 Ready for power on",
+      "start_index": 91,
+      "end_index": 91,
+      "nodes": []
+    },
+    {
+      "title": "7.10 A0014 Safe stop 1 (Emergency stop) active",
+      "start_index": 92,
+      "end_index": 92,
+      "nodes": []
+    },
+    {
+      "title": "7.11 A0015 Safe stop 1 active",
+      "start_index": 93,
+      "end_index": 93,
+      "nodes": []
+    },
+    {
+      "title": "7.12 A0016 Safe stop 2 active",
+      "start_index": 93,
+      "end_index": 93,
+      "nodes": []
+    },
+    {
+      "title": "7.13 A0017 Special mode motion active",
+      "start_index": 94,
+      "end_index": 94,
+      "nodes": []
+    },
+    {
+      "title": "7.14 A0018 Special mode safe motion 1 active",
+      "start_index": 95,
+      "end_index": 95,
+      "nodes": []
+    },
+    {
+      "title": "7.15 A0019 Special mode safe motion 2 active",
+      "start_index": 96,
+      "end_index": 96,
+      "nodes": []
+    },
+    {
+      "title": "7.16 A0020 Special mode safe motion 3 active",
+      "start_index": 97,
+      "end_index": 98,
+      "nodes": []
+    },
+    {
+      "title": "7.17 A0021 Special mode safe motion 4 active",
+      "start_index": 99,
+      "end_index": 99,
+      "nodes": []
+    },
+    {
+      "title": "7.18 A0050 Parameterization level 1 active",
+      "start_index": 100,
+      "end_index": 100,
+      "nodes": []
+    },
+    {
+      "title": "7.19 A0051 Operating mode",
+      "start_index": 100,
+      "end_index": 100,
+      "nodes": []
+    },
+    {
+      "title": "7.20 A0100 Torque control",
+      "start_index": 100,
+      "end_index": 100,
+      "nodes": []
+    },
+    {
+      "title": "7.21 A0101 Velocity control",
+      "start_index": 101,
+      "end_index": 101,
+      "nodes": []
+    },
+    {
+      "title": "7.22 A0102 Position mode, encoder 1",
+      "start_index": 101,
+      "end_index": 101,
+      "nodes": []
+    },
+    {
+      "title": "7.23 A0103 Position mode, encoder 2",
+      "start_index": 101,
+      "end_index": 101,
+      "nodes": []
+    },
+    {
+      "title": "7.24 A0104 Position mode lagless, encoder 1",
+      "start_index": 102,
+      "end_index": 102,
+      "nodes": []
+    },
+    {
+      "title": "7.25 A0105 Position mode lagless, encoder 2",
+      "start_index": 102,
+      "end_index": 102,
+      "nodes": []
+    },
+    {
+      "title": "7.26 A0106 Drive-internal interpolation, encoder 1",
+      "start_index": 103,
+      "end_index": 103,
+      "nodes": []
+    },
+    {
+      "title": "7.27 A0107 Drive-internal interpolation, encoder 2",
+      "start_index": 103,
+      "end_index": 103,
+      "nodes": []
+    },
+    {
+      "title": "7.28 A0108 Drive controlled interpolation, lagless, encoder 1",
+      "start_index": 103,
+      "end_index": 103,
+      "nodes": []
+    },
+    {
+      "title": "7.29 A0109 Drive controlled interpolation, lagless, encoder 2",
+      "start_index": 104,
+      "end_index": 104,
+      "nodes": []
+    },
+    {
+      "title": "7.30 A0110 Velocity synchronization, virtual master axis",
+      "start_index": 104,
+      "end_index": 104,
+      "nodes": []
+    },
+    {
+      "title": "7.31 A0111 Velocity synchronization, real master axis",
+      "start_index": 105,
+      "end_index": 105,
+      "nodes": []
+    },
+    {
+      "title": "7.32 A0112 Phase synchronization, encoder 1, virtual master axis",
+      "start_index": 105,
+      "end_index": 105,
+      "nodes": []
+    },
+    {
+      "title": "7.33 A0113 Phase synchronization, encoder 2, virtual master axis",
+      "start_index": 105,
+      "end_index": 105,
+      "nodes": []
+    },
+    {
+      "title": "7.34 A0114 Phase synchronization, encoder 1, real master axis",
+      "start_index": 106,
+      "end_index": 106,
+      "nodes": []
+    },
+    {
+      "title": "7.35 A0115 Phase synchronization, encoder 2, real master axis",
+      "start_index": 106,
+      "end_index": 106,
+      "nodes": []
+    },
+    {
+      "title": "7.36 A0116 Phase synchr. lagless, encoder 1, virtual master axis",
+      "start_index": 107,
+      "end_index": 107,
+      "nodes": []
+    },
+    {
+      "title": "7.37 A0117 Phase synchr. lagless, encoder 2, virtual master axis",
+      "start_index": 107,
+      "end_index": 107,
+      "nodes": []
+    },
+    {
+      "title": "7.38 A0118 Phase synchr. lagless, encoder 1, real master axis",
+      "start_index": 107,
+      "end_index": 107,
+      "nodes": []
+    },
+    {
+      "title": "7.39 A0119 Phase synchr. lagless, encoder 2, real master axis",
+      "start_index": 108,
+      "end_index": 108,
+      "nodes": []
+    },
+    {
+      "title": "7.40 A0128 Cam, encoder 1, virtual master axis",
+      "start_index": 108,
+      "end_index": 108,
+      "nodes": []
+    },
+    {
+      "title": "7.41 A0129 Cam, encoder 2, virtual master axis",
+      "start_index": 109,
+      "end_index": 109,
+      "nodes": []
+    },
+    {
+      "title": "7.42 A0130 Cam, encoder 1, real master axis",
+      "start_index": 109,
+      "end_index": 109,
+      "nodes": []
+    },
+    {
+      "title": "7.43 A0131 Cam, encoder 2, real master axis",
+      "start_index": 109,
+      "end_index": 109,
+      "nodes": []
+    },
+    {
+      "title": "7.44 A0132 Cam, lagless, encoder 1, virt. master axis",
+      "start_index": 110,
+      "end_index": 110,
+      "nodes": []
+    },
+    {
+      "title": "7.45 A0133 Cam, lagless, encoder 2, virt. master axis",
+      "start_index": 110,
+      "end_index": 110,
+      "nodes": []
+    },
+    {
+      "title": "7.46 A0134 Cam, lagless, encoder 1, real master axis",
+      "start_index": 111,
+      "end_index": 111,
+      "nodes": []
+    },
+    {
+      "title": "7.47 A0135 Cam, lagless, encoder 2, real master axis",
+      "start_index": 111,
+      "end_index": 111,
+      "nodes": []
+    },
+    {
+      "title": "7.48 A0136 MotionProfile, encoder 1, virtual master axis",
+      "start_index": 112,
+      "end_index": 112,
+      "nodes": []
+    },
+    {
+      "title": "7.49 A0137 MotionProfile, encoder 2, virtual master axis",
+      "start_index": 112,
+      "end_index": 112,
+      "nodes": []
+    },
+    {
+      "title": "7.50 A0138 MotionProfile, encoder 2, real master axis",
+      "start_index": 113,
+      "end_index": 113,
+      "nodes": []
+    },
+    {
+      "title": "7.51 A0139 MotionProfile, encoder 1, real master axis",
+      "start_index": 113,
+      "end_index": 113,
+      "nodes": []
+    },
+    {
+      "title": "7.52 A0140 MotionProfile lagless, encoder 1, virtual master axis",
+      "start_index": 114,
+      "end_index": 114,
+      "nodes": []
+    },
+    {
+      "title": "7.53 A0141 MotionProfile lagless, encoder 2, virtual master axis",
+      "start_index": 114,
+      "end_index": 114,
+      "nodes": []
+    },
+    {
+      "title": "7.54 A0142 MotionProfile lagless, encoder 1, real master axis",
+      "start_index": 115,
+      "end_index": 115,
+      "nodes": []
+    },
+    {
+      "title": "7.55 A0143 MotionProfile lagless, encoder 2, real master axis",
+      "start_index": 115,
+      "end_index": 115,
+      "nodes": []
+    },
+    {
+      "title": "7.56 A0150 Drive-controlled positioning, encoder 1",
+      "start_index": 116,
+      "end_index": 116,
+      "nodes": []
+    },
+    {
+      "title": "7.57 A0151 Drive-controlled positioning, encoder 1, lagless",
+      "start_index": 116,
+      "end_index": 116,
+      "nodes": []
+    },
+    {
+      "title": "7.58 A0152 Drive-controlled positioning, encoder 2",
+      "start_index": 117,
+      "end_index": 117,
+      "nodes": []
+    },
+    {
+      "title": "7.59 A0153 Drive-controlled positioning, encoder 2, lagless",
+      "start_index": 117,
+      "end_index": 117,
+      "nodes": []
+    },
+    {
+      "title": "7.60 A0154 Position mode drive controlled, encoder 1",
+      "start_index": 118,
+      "end_index": 118,
+      "nodes": []
+    },
+    {
+      "title": "7.61 A0155 Position mode drive controlled, encoder 2",
+      "start_index": 118,
+      "end_index": 118,
+      "nodes": []
+    },
+    {
+      "title": "7.62 A0156 Position mode lagless, encoder 1 drive controlled",
+      "start_index": 119,
+      "end_index": 119,
+      "nodes": []
+    },
+    {
+      "title": "7.63 A0157 Position mode lagless, encoder 2 drive controlled",
+      "start_index": 119,
+      "end_index": 119,
+      "nodes": []
+    },
+    {
+      "title": "7.64 A0160 Position mode drive controlled",
+      "start_index": 120,
+      "end_index": 120,
+      "nodes": []
+    },
+    {
+      "title": "7.65 A0161 Drive-controlled positioning",
+      "start_index": 120,
+      "end_index": 120,
+      "nodes": []
+    },
+    {
+      "title": "7.66 A0162 Positioning block mode",
+      "start_index": 121,
+      "end_index": 121,
+      "nodes": []
+    },
+    {
+      "title": "7.67 A0163 Position synchronization",
+      "start_index": 121,
+      "end_index": 121,
+      "nodes": []
+    },
+    {
+      "title": "7.68 A0164 Velocity synchronization",
+      "start_index": 122,
+      "end_index": 122,
+      "nodes": []
+    },
+    {
+      "title": "7.69 A0206 Positioning block mode, encoder 1",
+      "start_index": 122,
+      "end_index": 122,
+      "nodes": []
+    },
+    {
+      "title": "7.70 A0207 Positioning block mode lagless, encoder 1",
+      "start_index": 122,
+      "end_index": 122,
+      "nodes": []
+    },
+    {
+      "title": "7.71 A0210 Positioning block mode, encoder 2",
+      "start_index": 123,
+      "end_index": 123,
+      "nodes": []
+    },
+    {
+      "title": "7.72 A0211 Positioning block mode lagless, encoder 2",
+      "start_index": 123,
+      "end_index": 123,
+      "nodes": []
+    },
+    {
+      "title": "7.73 A0403 Quick stop with probe detection is active",
+      "start_index": 123,
+      "end_index": 123,
+      "nodes": []
+    },
+    {
+      "title": "7.74 A0500 Supply module in voltage control",
+      "start_index": 124,
+      "end_index": 124,
+      "nodes": []
+    },
+    {
+      "title": "7.75 A0502 Supply module in operation",
+      "start_index": 124,
+      "end_index": 124,
+      "nodes": []
+    },
+    {
+      "title": "7.76 A0503 DC bus charging active",
+      "start_index": 124,
+      "end_index": 124,
+      "nodes": []
+    },
+    {
+      "title": "7.77 A0520 DC bus quick discharge active",
+      "start_index": 125,
+      "end_index": 125,
+      "nodes": []
+    },
+    {
+      "title": "7.78 A0800 Unknown operating mode",
+      "start_index": 125,
+      "end_index": 125,
+      "nodes": []
+    },
+    {
+      "title": "7.79 A4000 Automatic drive check and adjustment",
+      "start_index": 126,
+      "end_index": 126,
+      "nodes": []
+    },
+    {
+      "title": "7.80 A4001 Drive deceleration to standstill",
+      "start_index": 126,
+      "end_index": 126,
+      "nodes": []
+    },
+    {
+      "title": "7.81 A4002 Drive in automatic mode",
+      "start_index": 127,
+      "end_index": 127,
+      "nodes": []
+    },
+    {
+      "title": "7.82 A4003 Setting-up mode is active",
+      "start_index": 127,
+      "end_index": 128,
+      "nodes": []
+    },
+    {
+      "title": "8.1 Fatal System Errors (F9xxx and E-0000)",
+      "start_index": 129,
+      "end_index": 130,
+      "nodes": [
+        {
+          "title": "8.1.1 Behavior in the Case of Fatal System Errors",
+          "start_index": 129,
+          "end_index": 129,
+          "nodes": []
+        },
+        {
+          "title": "8.1.2 E0000 E-0000 Processor exception error",
+          "start_index": 129,
+          "end_index": 129,
+          "nodes": []
+        },
+        {
+          "title": "8.1.3 F9001 Error internal function call",
+          "start_index": 130,
+          "end_index": 130,
+          "nodes": []
+        },
+        {
+          "title": "8.1.4 F9002 Error internal RTOS function call",
+          "start_index": 131,
+          "end_index": 131,
+          "nodes": []
+        },
+        {
+          "title": "8.1.5 F9003 Watchdog",
+          "start_index": 131,
+          "end_index": 131,
+          "nodes": []
+        },
+        {
+          "title": "8.1.6 F9004 Hardware trap",
+          "start_index": 131,
+          "end_index": 131,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.2 Fatal Errors (F8xxx)",
+      "start_index": 131,
+      "end_index": 159,
+      "nodes": [
+        {
+          "title": "8.2.1 Behavior in Case of Fatal Errors (F8xxx)",
+          "start_index": 131,
+          "end_index": 131,
+          "nodes": []
+        },
+        {
+          "title": "8.2.2 F8000 Fatal hardware error",
+          "start_index": 132,
+          "end_index": 132,
+          "nodes": []
+        },
+        {
+          "title": "8.2.3 F8010 Autom. commutation: Max. motion range when moving back",
+          "start_index": 133,
+          "end_index": 133,
+          "nodes": []
+        },
+        {
+          "title": "8.2.4 F8011 Commutation offset could not be determined",
+          "start_index": 134,
+          "end_index": 134,
+          "nodes": []
+        },
+        {
+          "title": "8.2.5 F8012 Autom. commutation: Max. motion range",
+          "start_index": 135,
+          "end_index": 135,
+          "nodes": []
+        },
+        {
+          "title": "8.2.6 F8013 Automatic commutation: Current too low",
+          "start_index": 135,
+          "end_index": 135,
+          "nodes": []
+        },
+        {
+          "title": "8.2.7 F8014 Automatic commutation: Overcurrent",
+          "start_index": 136,
+          "end_index": 136,
+          "nodes": []
+        },
+        {
+          "title": "8.2.8 F8015 Automatic commutation: Timeout",
+          "start_index": 137,
+          "end_index": 137,
+          "nodes": []
+        },
+        {
+          "title": "8.2.9 F8016 Automatic commutation: Iteration without result",
+          "start_index": 137,
+          "end_index": 137,
+          "nodes": []
+        },
+        {
+          "title": "8.2.10 F8017 Automatic commutation: Incorrect commutation adjustment",
+          "start_index": 138,
+          "end_index": 138,
+          "nodes": []
+        },
+        {
+          "title": "8.2.11 F8018 Device overtemperature shutdown",
+          "start_index": 139,
+          "end_index": 139,
+          "nodes": []
+        },
+        {
+          "title": "8.2.12 Enc. 1: Enc. signals incorr. (can be cleared in ph. 2)",
+          "start_index": 140,
+          "end_index": 140,
+          "nodes": []
+        },
+        {
+          "title": "8.2.13 Error mechanical link of encoder or motor connection",
+          "start_index": 141,
+          "end_index": 141,
+          "nodes": []
+        },
+        {
+          "title": "8.2.14 Overvoltage in power section",
+          "start_index": 141,
+          "end_index": 141,
+          "nodes": []
+        },
+        {
+          "title": "8.2.15 F8027 Safe torque off while drive enabled",
+          "start_index": 142,
+          "end_index": 142,
+          "nodes": []
+        },
+        {
+          "title": "8.2.16 F8028 Overcurrent in power section",
+          "start_index": 143,
+          "end_index": 143,
+          "nodes": []
+        },
+        {
+          "title": "8.2.17 F8030 Safe stop 1 while drive enabled",
+          "start_index": 143,
+          "end_index": 143,
+          "nodes": []
+        },
+        {
+          "title": "8.2.18 F8042 Encoder 2 error: Signal amplitude incorrect",
+          "start_index": 144,
+          "end_index": 144,
+          "nodes": []
+        },
+        {
+          "title": "8.2.19 Device overload shutdown",
+          "start_index": 145,
+          "end_index": 145,
+          "nodes": []
+        },
+        {
+          "title": "8.2.20 Overcurrent in power section",
+          "start_index": 145,
+          "end_index": 145,
+          "nodes": []
+        },
+        {
+          "title": "8.2.21 F8064 Interruption of motor phase",
+          "start_index": 146,
+          "end_index": 146,
+          "nodes": []
+        },
+        {
+          "title": "8.2.22 F8067 Synchronization PWM-Timer wrong",
+          "start_index": 147,
+          "end_index": 147,
+          "nodes": []
+        },
+        {
+          "title": "8.2.23 F8069 +/-15Volt DC error",
+          "start_index": 147,
+          "end_index": 147,
+          "nodes": []
+        },
+        {
+          "title": "8.2.24 F8070 +24Volt DC error",
+          "start_index": 148,
+          "end_index": 148,
+          "nodes": []
+        },
+        {
+          "title": "8.2.25 F8076 Error in error angle loop",
+          "start_index": 148,
+          "end_index": 148,
+          "nodes": []
+        },
+        {
+          "title": "8.2.26 F8078 Speed loop error",
+          "start_index": 149,
+          "end_index": 149,
+          "nodes": []
+        },
+        {
+          "title": "8.2.27 F8079 Velocity limit value exceeded",
+          "start_index": 150,
+          "end_index": 150,
+          "nodes": []
+        },
+        {
+          "title": "8.2.28 F8091 Power section defective",
+          "start_index": 150,
+          "end_index": 150,
+          "nodes": []
+        },
+        {
+          "title": "8.2.29 F8100 Error when initializing the parameter handling",
+          "start_index": 151,
+          "end_index": 151,
+          "nodes": []
+        },
+        {
+          "title": "8.2.30 F8102 Error when initializing power section",
+          "start_index": 152,
+          "end_index": 152,
+          "nodes": []
+        },
+        {
+          "title": "8.2.31 F8118 Invalid power section/firmware combination",
+          "start_index": 152,
+          "end_index": 152,
+          "nodes": []
+        },
+        {
+          "title": "8.2.32 F8120 Invalid control section/firmware combination",
+          "start_index": 153,
+          "end_index": 153,
+          "nodes": []
+        },
+        {
+          "title": "8.2.33 F8122 Control section defective",
+          "start_index": 153,
+          "end_index": 153,
+          "nodes": []
+        },
+        {
+          "title": "8.2.34 F8129 Incorrect optional module firmware",
+          "start_index": 153,
+          "end_index": 153,
+          "nodes": []
+        },
+        {
+          "title": "8.2.35 F8130 Firmware of option 2 of safety technology defective",
+          "start_index": 154,
+          "end_index": 154,
+          "nodes": []
+        },
+        {
+          "title": "8.2.36 F8133 Error when checking interrupting circuits",
+          "start_index": 154,
+          "end_index": 154,
+          "nodes": []
+        },
+        {
+          "title": "8.2.37 F8134 SBS: Fatal error",
+          "start_index": 155,
+          "end_index": 155,
+          "nodes": []
+        },
+        {
+          "title": "8.2.38 F8135 SMD: Velocity exceeded",
+          "start_index": 156,
+          "end_index": 156,
+          "nodes": []
+        },
+        {
+          "title": "8.2.39 F8140 Fatal CCD error",
+          "start_index": 156,
+          "end_index": 156,
+          "nodes": []
+        },
+        {
+          "title": "8.2.40 Safety technology basic initialization incorrect",
+          "start_index": 156,
+          "end_index": 156,
+          "nodes": []
+        },
+        {
+          "title": "8.2.41 Safety technology configuration parameter invalid",
+          "start_index": 157,
+          "end_index": 157,
+          "nodes": []
+        },
+        {
+          "title": "8.2.42 F8813 Connection error mains choke",
+          "start_index": 158,
+          "end_index": 158,
+          "nodes": []
+        },
+        {
+          "title": "8.2.43 F8830 Power section error",
+          "start_index": 159,
+          "end_index": 159,
+          "nodes": []
+        },
+        {
+          "title": "8.2.44 F8838 Overcurrent external braking resistor",
+          "start_index": 159,
+          "end_index": 159,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.3 Safety Technology Errors (F7xxx)",
+      "start_index": 160,
+      "end_index": 169,
+      "nodes": [
+        {
+          "title": "8.3.1 Behavior in Case of Safety Technology Errors",
+          "start_index": 160,
+          "end_index": 160,
+          "nodes": []
+        },
+        {
+          "title": "8.3.2 F7010 Safely-limited increment exceeded",
+          "start_index": 161,
+          "end_index": 161,
+          "nodes": []
+        },
+        {
+          "title": "8.3.3 F7011 Safely-monitored position, exceeded in pos. direction",
+          "start_index": 162,
+          "end_index": 162,
+          "nodes": []
+        },
+        {
+          "title": "8.3.4 F7012 Safely-monitored position, exceeded in neg. direction",
+          "start_index": 162,
+          "end_index": 162,
+          "nodes": []
+        },
+        {
+          "title": "8.3.5 F7013 Safely-limited speed exceeded",
+          "start_index": 163,
+          "end_index": 163,
+          "nodes": []
+        },
+        {
+          "title": "8.3.6 F7014 Timeout safely-monitored transient oscillation",
+          "start_index": 163,
+          "end_index": 163,
+          "nodes": []
+        },
+        {
+          "title": "8.3.7 F7020 Safe maximum speed exceeded",
+          "start_index": 164,
+          "end_index": 164,
+          "nodes": []
+        },
+        {
+          "title": "8.3.8 F7021 Safely-limited position exceeded",
+          "start_index": 165,
+          "end_index": 165,
+          "nodes": []
+        },
+        {
+          "title": "8.3.9 F7030 Position window Safe stop 2 exceeded",
+          "start_index": 165,
+          "end_index": 165,
+          "nodes": []
+        },
+        {
+          "title": "8.3.10 F7031 Incorrect direction of motion",
+          "start_index": 166,
+          "end_index": 166,
+          "nodes": []
+        },
+        {
+          "title": "8.3.11 F7040 Validation error parameterized - effective threshold",
+          "start_index": 166,
+          "end_index": 166,
+          "nodes": []
+        },
+        {
+          "title": "8.3.12 F7041 Actual position value validation error",
+          "start_index": 167,
+          "end_index": 167,
+          "nodes": []
+        },
+        {
+          "title": "8.3.13 F7042 Validation error of safe operation mode",
+          "start_index": 168,
+          "end_index": 168,
+          "nodes": []
+        },
+        {
+          "title": "8.3.14 F7043 Error of output stage interlock",
+          "start_index": 168,
+          "end_index": 168,
+          "nodes": []
+        },
+        {
+          "title": "8.3.15 F7050 Time for stopping process exceeded",
+          "start_index": 169,
+          "end_index": 169,
+          "nodes": []
+        },
+        {
+          "title": "8.3.16 F7051 Safely-monitored deceleration exceeded",
+          "start_index": 169,
+          "end_index": 169,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.4 Errors of Category F6xxx",
+      "start_index": 170,
+      "end_index": 179,
+      "nodes": [
+        {
+          "title": "8.4.1 Behavior in Case of Errors of Category F6xxx",
+          "start_index": 170,
+          "end_index": 170,
+          "nodes": []
+        },
+        {
+          "title": "8.4.2 F6006 Incorrect initialization of effective master axis position",
+          "start_index": 171,
+          "end_index": 171,
+          "nodes": []
+        },
+        {
+          "title": "8.4.3 F6010 PLC runtime error",
+          "start_index": 172,
+          "end_index": 172,
+          "nodes": []
+        },
+        {
+          "title": "8.4.4 F6024 Maximum braking time exceeded",
+          "start_index": 173,
+          "end_index": 173,
+          "nodes": []
+        },
+        {
+          "title": "8.4.5 F6028 Position limit value exceeded (overflow)",
+          "start_index": 174,
+          "end_index": 174,
+          "nodes": []
+        },
+        {
+          "title": "8.4.6 F6029 Positive position limit exceeded",
+          "start_index": 175,
+          "end_index": 175,
+          "nodes": []
+        },
+        {
+          "title": "8.4.7 F6030 Negative position limit exceeded",
+          "start_index": 176,
+          "end_index": 176,
+          "nodes": []
+        },
+        {
+          "title": "8.4.8 F6034 Emergency-Stop activated",
+          "start_index": 176,
+          "end_index": 176,
+          "nodes": []
+        },
+        {
+          "title": "8.4.9 F6042 Both travel range limit switches activated",
+          "start_index": 177,
+          "end_index": 177,
+          "nodes": []
+        },
+        {
+          "title": "8.4.10 F6043 Positive travel range limit switch activated",
+          "start_index": 178,
+          "end_index": 178,
+          "nodes": []
+        },
+        {
+          "title": "8.4.11 F6044 Negative travel range limit switch activated",
+          "start_index": 179,
+          "end_index": 179,
+          "nodes": []
+        },
+        {
+          "title": "8.4.12 F6140 CCD slave error (emergency halt)",
+          "start_index": 179,
+          "end_index": 179,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.5 Interface Errors (F4xxx)",
+      "start_index": 180,
+      "end_index": 189,
+      "nodes": [
+        {
+          "title": "8.5.1 Behavior in Case of Interface Errors",
+          "start_index": 180,
+          "end_index": 180,
+          "nodes": []
+        },
+        {
+          "title": "8.5.2 F4001 Sync telegram failure",
+          "start_index": 180,
+          "end_index": 180,
+          "nodes": []
+        },
+        {
+          "title": "8.5.3 F4002 RTD telegram failure",
+          "start_index": 181,
+          "end_index": 182,
+          "nodes": []
+        },
+        {
+          "title": "8.5.4 F4003 Invalid communication phase shutdown",
+          "start_index": 183,
+          "end_index": 183,
+          "nodes": []
+        },
+        {
+          "title": "8.5.5 F4004 Error during phase progression",
+          "start_index": 183,
+          "end_index": 183,
+          "nodes": []
+        },
+        {
+          "title": "8.5.6 F4005 Error during phase regression",
+          "start_index": 183,
+          "end_index": 183,
+          "nodes": []
+        },
+        {
+          "title": "8.5.7 F4006 Phase switching without ready signal",
+          "start_index": 184,
+          "end_index": 184,
+          "nodes": []
+        },
+        {
+          "title": "8.5.8 F4009 Bus failure",
+          "start_index": 184,
+          "end_index": 185,
+          "nodes": []
+        },
+        {
+          "title": "8.5.9 F4011 Communication watchdog: Overload of cyclic communication",
+          "start_index": 186,
+          "end_index": 186,
+          "nodes": []
+        },
+        {
+          "title": "8.5.10 F4012 Incorrect I/O length",
+          "start_index": 187,
+          "end_index": 187,
+          "nodes": []
+        },
+        {
+          "title": "8.5.11 F4016 PLC double real-time channel failure",
+          "start_index": 187,
+          "end_index": 187,
+          "nodes": []
+        },
+        {
+          "title": "8.5.12 F4017 S-III: Incorrect sequence during phase switch",
+          "start_index": 188,
+          "end_index": 188,
+          "nodes": []
+        },
+        {
+          "title": "8.5.13 F4034 Emergency-Stop activated",
+          "start_index": 188,
+          "end_index": 188,
+          "nodes": []
+        },
+        {
+          "title": "8.5.14 F4140 CCD communication error",
+          "start_index": 189,
+          "end_index": 189,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.6 Non-Fatal Safety Technology Errors (F3xxx)",
+      "start_index": 190,
+      "end_index": 215,
+      "nodes": [
+        {
+          "title": "8.6.1 Behavior in Case of Non-Fatal Safety Technology Errors",
+          "start_index": 190,
+          "end_index": 190,
+          "nodes": []
+        },
+        {
+          "title": "8.6.2 F3111 Refer. missing when selecting safety related end pos",
+          "start_index": 190,
+          "end_index": 190,
+          "nodes": []
+        },
+        {
+          "title": "8.6.3 F3112 Safe reference missing",
+          "start_index": 191,
+          "end_index": 192,
+          "nodes": []
+        },
+        {
+          "title": "8.6.4 F3115 Brake check time interval exceeded",
+          "start_index": 193,
+          "end_index": 193,
+          "nodes": []
+        },
+        {
+          "title": "8.6.5 F3116 Nominal load torque of holding system exceeded",
+          "start_index": 194,
+          "end_index": 194,
+          "nodes": []
+        },
+        {
+          "title": "8.6.6 F3117 Actual position values validation error",
+          "start_index": 195,
+          "end_index": 195,
+          "nodes": []
+        },
+        {
+          "title": "8.6.7 F3122 SBS: System error",
+          "start_index": 196,
+          "end_index": 196,
+          "nodes": []
+        },
+        {
+          "title": "8.6.8 F3123 SBS: Brake check missing",
+          "start_index": 196,
+          "end_index": 196,
+          "nodes": []
+        },
+        {
+          "title": "8.6.9 F3130 Error when checking input signals",
+          "start_index": 197,
+          "end_index": 197,
+          "nodes": []
+        },
+        {
+          "title": "8.6.10 F3131 Error when checking acknowledgment signal",
+          "start_index": 198,
+          "end_index": 198,
+          "nodes": []
+        },
+        {
+          "title": "8.6.11 F3132 Error when checking diagnostic output signal",
+          "start_index": 199,
+          "end_index": 199,
+          "nodes": []
+        },
+        {
+          "title": "8.6.12 F3133 Error when checking interrupting circuits",
+          "start_index": 200,
+          "end_index": 200,
+          "nodes": []
+        },
+        {
+          "title": "8.6.13 F3134 Dynamization time interval incorrect",
+          "start_index": 201,
+          "end_index": 202,
+          "nodes": []
+        },
+        {
+          "title": "8.6.14 F3135 Dynamization pulse width incorrect",
+          "start_index": 203,
+          "end_index": 204,
+          "nodes": []
+        },
+        {
+          "title": "8.6.15 F3140 Safety parameters validation error",
+          "start_index": 205,
+          "end_index": 205,
+          "nodes": []
+        },
+        {
+          "title": "8.6.16 F3141 Selection validation error",
+          "start_index": 206,
+          "end_index": 206,
+          "nodes": []
+        },
+        {
+          "title": "8.6.17 F3142 Activation time of enabling control exceeded",
+          "start_index": 206,
+          "end_index": 207,
+          "nodes": []
+        },
+        {
+          "title": "8.6.18 F3143 Safety command for clearing errors incorrect",
+          "start_index": 208,
+          "end_index": 208,
+          "nodes": []
+        },
+        {
+          "title": "8.6.19 F3144 Incorrect safety configuration",
+          "start_index": 209,
+          "end_index": 209,
+          "nodes": []
+        },
+        {
+          "title": "8.6.20 F3145 Error when unlocking the safety door",
+          "start_index": 210,
+          "end_index": 210,
+          "nodes": []
+        },
+        {
+          "title": "8.6.21 F3146 System error channel 2",
+          "start_index": 211,
+          "end_index": 211,
+          "nodes": []
+        },
+        {
+          "title": "8.6.22 F3147 System error channel 1",
+          "start_index": 212,
+          "end_index": 212,
+          "nodes": []
+        },
+        {
+          "title": "8.6.23 F3150 Safety command for system start incorrect",
+          "start_index": 213,
+          "end_index": 213,
+          "nodes": []
+        },
+        {
+          "title": "8.6.24 F3151 Safety command for system halt incorrect",
+          "start_index": 214,
+          "end_index": 214,
+          "nodes": []
+        },
+        {
+          "title": "8.6.25 F3152 Incorrect backup of safety technology data",
+          "start_index": 214,
+          "end_index": 214,
+          "nodes": []
+        },
+        {
+          "title": "8.6.26 F3160 Communication error of safe communication",
+          "start_index": 215,
+          "end_index": 215,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "8.7 Non-Fatal Errors (F2xxx)",
+      "start_index": 216,
+      "end_index": 293,
+      "nodes": [
+        {
+          "title": "8.7.1 Behavior in the Case of Non-Fatal Errors",
+          "start_index": 216,
+          "end_index": 216,
+          "nodes": []
+        },
+        {
+          "title": "8.7.2 F2002 Assignment of encoder for synchronization is not allowed",
+          "start_index": 216,
+          "end_index": 216,
+          "nodes": []
+        },
+        {
+          "title": "8.7.3 F2003 Motion step skipped",
+          "start_index": 217,
+          "end_index": 217,
+          "nodes": []
+        },
+        {
+          "title": "8.7.4 F2004 Error in MotionProfile",
+          "start_index": 218,
+          "end_index": 218,
+          "nodes": []
+        },
+        {
+          "title": "8.7.5 F2005 Cam table invalid",
+          "start_index": 219,
+          "end_index": 219,
+          "nodes": []
+        },
+        {
+          "title": "8.7.6 F2006 MMC was removed",
+          "start_index": 220,
+          "end_index": 220,
+          "nodes": []
+        },
+        {
+          "title": "8.7.7 F2007 Switching to non-initialized operation mode",
+          "start_index": 220,
+          "end_index": 220,
+          "nodes": []
+        },
+        {
+          "title": "8.7.8 F2008 RL The motor type has changed",
+          "start_index": 221,
+          "end_index": 221,
+          "nodes": []
+        },
+        {
+          "title": "8.7.9 F2009 PL Load parameter default values",
+          "start_index": 222,
+          "end_index": 222,
+          "nodes": []
+        },
+        {
+          "title": "8.7.10 F2010 Error when initializing digital I/O (-> S-0-0423)",
+          "start_index": 223,
+          "end_index": 223,
+          "nodes": []
+        },
+        {
+          "title": "8.7.11 F2011 PLC - Error no. 1",
+          "start_index": 224,
+          "end_index": 224,
+          "nodes": []
+        },
+        {
+          "title": "8.7.12 F2012 PLC - Error no. 2",
+          "start_index": 225,
+          "end_index": 225,
+          "nodes": []
+        },
+        {
+          "title": "8.7.13 F2013 PLC - Error no. 3",
+          "start_index": 225,
+          "end_index": 225,
+          "nodes": []
+        },
+        {
+          "title": "8.7.14 F2014 PLC - Error no. 4",
+          "start_index": 225,
+          "end_index": 225,
+          "nodes": []
+        },
+        {
+          "title": "8.7.15 F2015 PLC - Error no. 5",
+          "start_index": 226,
+          "end_index": 226,
+          "nodes": []
+        },
+        {
+          "title": "8.7.16 F2016 PLC - Error no. 6",
+          "start_index": 226,
+          "end_index": 226,
+          "nodes": []
+        },
+        {
+          "title": "8.7.17 F2017 PLC - Error no. 7",
+          "start_index": 227,
+          "end_index": 227,
+          "nodes": []
+        },
+        {
+          "title": "8.7.18 F2018 Device overtemperature shutdown",
+          "start_index": 227,
+          "end_index": 227,
+          "nodes": []
+        },
+        {
+          "title": "8.7.19 F2019 Motor overtemperature shutdown",
+          "start_index": 228,
+          "end_index": 228,
+          "nodes": []
+        },
+        {
+          "title": "8.7.20 F2021 Motor temperature monitor defective",
+          "start_index": 229,
+          "end_index": 229,
+          "nodes": []
+        },
+        {
+          "title": "8.7.21 F2022 Device temperature monitor defective",
+          "start_index": 230,
+          "end_index": 230,
+          "nodes": []
+        },
+        {
+          "title": "8.7.22 F2025 Drive not ready for control",
+          "start_index": 230,
+          "end_index": 230,
+          "nodes": []
+        },
+        {
+          "title": "8.7.23 F2026 Undervoltage in power section",
+          "start_index": 231,
+          "end_index": 231,
+          "nodes": []
+        },
+        {
+          "title": "8.7.24 F2027 Excessive oscillation in DC bus",
+          "start_index": 231,
+          "end_index": 231,
+          "nodes": []
+        },
+        {
+          "title": "8.7.25 F2028 Excessive deviation",
+          "start_index": 232,
+          "end_index": 232,
+          "nodes": []
+        },
+        {
+          "title": "8.7.26 F2031 Encoder 1 error: Signal amplitude incorrect",
+          "start_index": 232,
+          "end_index": 232,
+          "nodes": []
+        },
+        {
+          "title": "8.7.27 F2032 Validation error during commutation fine adjustment",
+          "start_index": 233,
+          "end_index": 233,
+          "nodes": []
+        },
+        {
+          "title": "8.7.28 F2033 External power supply X10 error",
+          "start_index": 234,
+          "end_index": 234,
+          "nodes": []
+        },
+        {
+          "title": "8.7.29 F2036 Excessive position feedback difference",
+          "start_index": 234,
+          "end_index": 234,
+          "nodes": []
+        },
+        {
+          "title": "8.7.30 F2037 Excessive position command difference",
+          "start_index": 235,
+          "end_index": 235,
+          "nodes": []
+        },
+        {
+          "title": "8.7.31 F2039 Maximum acceleration exceeded",
+          "start_index": 236,
+          "end_index": 236,
+          "nodes": []
+        },
+        {
+          "title": "8.7.32 F2040 Device overtemperature 2 shutdown",
+          "start_index": 236,
+          "end_index": 236,
+          "nodes": []
+        },
+        {
+          "title": "8.7.33 F2042 Encoder 2: Encoder signals incorrect",
+          "start_index": 237,
+          "end_index": 237,
+          "nodes": []
+        },
+        {
+          "title": "8.7.34 F2043 Measuring encoder: Encoder signals incorrect",
+          "start_index": 238,
+          "end_index": 238,
+          "nodes": []
+        },
+        {
+          "title": "8.7.35 F2044 External power supply X15 error",
+          "start_index": 239,
+          "end_index": 239,
+          "nodes": []
+        },
+        {
+          "title": "8.7.36 F2048 Low battery voltage",
+          "start_index": 239,
+          "end_index": 239,
+          "nodes": []
+        },
+        {
+          "title": "8.7.37 F2050 Overflow of target position preset memory",
+          "start_index": 240,
+          "end_index": 240,
+          "nodes": []
+        },
+        {
+          "title": "8.7.38 F2051 No sequential block in target position preset memory",
+          "start_index": 241,
+          "end_index": 241,
+          "nodes": []
+        },
+        {
+          "title": "8.7.39 F2053 Incr. encoder emulator: Pulse frequency too high",
+          "start_index": 241,
+          "end_index": 241,
+          "nodes": []
+        },
+        {
+          "title": "8.7.40 F2054 Incr. encoder emulator: Hardware error",
+          "start_index": 242,
+          "end_index": 242,
+          "nodes": []
+        },
+        {
+          "title": "8.7.41 F2055 External power supply dig. I/O error",
+          "start_index": 243,
+          "end_index": 243,
+          "nodes": []
+        },
+        {
+          "title": "8.7.42 F2057 Target position out of travel range",
+          "start_index": 243,
+          "end_index": 243,
+          "nodes": []
+        },
+        {
+          "title": "8.7.43 F2058 Internal overflow by positioning input",
+          "start_index": 244,
+          "end_index": 244,
+          "nodes": []
+        },
+        {
+          "title": "8.7.44 F2059 Incorrect command value direction when positioning",
+          "start_index": 245,
+          "end_index": 245,
+          "nodes": []
+        },
+        {
+          "title": "8.7.45 F2063 Internal overflow master axis generator",
+          "start_index": 246,
+          "end_index": 246,
+          "nodes": []
+        },
+        {
+          "title": "8.7.46 F2064 Incorrect cmd value direction master axis generator",
+          "start_index": 246,
+          "end_index": 246,
+          "nodes": []
+        },
+        {
+          "title": "8.7.47 F2067 Synchronization to master communication incorrect",
+          "start_index": 247,
+          "end_index": 247,
+          "nodes": []
+        },
+        {
+          "title": "8.7.48 F2068 Brake error",
+          "start_index": 247,
+          "end_index": 247,
+          "nodes": []
+        },
+        {
+          "title": "8.7.49 F2069 Error when releasing the motor holding brake",
+          "start_index": 248,
+          "end_index": 248,
+          "nodes": []
+        },
+        {
+          "title": "8.7.50 F2074 Actual pos. value 1 outside absolute encoder window",
+          "start_index": 249,
+          "end_index": 249,
+          "nodes": []
+        },
+        {
+          "title": "8.7.51 F2075 Actual pos. value 2 outside absolute encoder window",
+          "start_index": 249,
+          "end_index": 249,
+          "nodes": []
+        },
+        {
+          "title": "8.7.52 F2076 Actual pos. value 3 outside absolute encoder window",
+          "start_index": 250,
+          "end_index": 250,
+          "nodes": []
+        },
+        {
+          "title": "8.7.53 F2077 Current measurement trim wrong",
+          "start_index": 251,
+          "end_index": 251,
+          "nodes": []
+        },
+        {
+          "title": "8.7.54 F2086 Error supply module",
+          "start_index": 252,
+          "end_index": 252,
+          "nodes": []
+        },
+        {
+          "title": "8.7.55 F2087 Module group communication error",
+          "start_index": 252,
+          "end_index": 252,
+          "nodes": []
+        },
+        {
+          "title": "8.7.56 F2100 Incorrect access to command value memory",
+          "start_index": 253,
+          "end_index": 253,
+          "nodes": []
+        },
+        {
+          "title": "8.7.57 F2101 It was impossible to address MMC",
+          "start_index": 253,
+          "end_index": 253,
+          "nodes": []
+        },
+        {
+          "title": "8.7.58 F2102 It was impossible to address I2C memory",
+          "start_index": 254,
+          "end_index": 254,
+          "nodes": []
+        },
+        {
+          "title": "8.7.59 F2103 It was impossible to address EnDat memory",
+          "start_index": 254,
+          "end_index": 254,
+          "nodes": []
+        },
+        {
+          "title": "8.7.60 F2104 Commutation offset invalid",
+          "start_index": 255,
+          "end_index": 255,
+          "nodes": []
+        },
+        {
+          "title": "8.7.61 F2105 It was impossible to address Hiperface memory",
+          "start_index": 255,
+          "end_index": 255,
+          "nodes": []
+        },
+        {
+          "title": "8.7.62 F2110 Error in non-cyclical data communic. of power section",
+          "start_index": 256,
+          "end_index": 256,
+          "nodes": []
+        },
+        {
+          "title": "8.7.63 F2120 MMC: Defective or missing, replace",
+          "start_index": 256,
+          "end_index": 256,
+          "nodes": []
+        },
+        {
+          "title": "8.7.64 F2121 MMC: Incorrect data or file, create correctly",
+          "start_index": 257,
+          "end_index": 257,
+          "nodes": []
+        },
+        {
+          "title": "8.7.65 F2122 MMC: Incorrect IBF file, correct it",
+          "start_index": 257,
+          "end_index": 257,
+          "nodes": []
+        },
+        {
+          "title": "8.7.66 F2123 Retain data backup impossible",
+          "start_index": 258,
+          "end_index": 284,
+          "nodes": []
+        },
+        {
+          "title": "9.1.10 E8041 Current limit active",
+          "start_index": 285,
+          "end_index": 285,
+          "nodes": []
+        },
+        {
+          "title": "9.1.11 E8042 Both travel range limit switches activated",
+          "start_index": 285,
+          "end_index": 285,
+          "nodes": []
+        },
+        {
+          "title": "9.1.12 E8043 Positive travel range limit switch activated",
+          "start_index": 286,
+          "end_index": 286,
+          "nodes": []
+        },
+        {
+          "title": "9.1.13 E8044 Negative travel range limit switch activated",
+          "start_index": 287,
+          "end_index": 287,
+          "nodes": []
+        },
+        {
+          "title": "9.1.14 E8055 Motor overload, current limit active",
+          "start_index": 287,
+          "end_index": 287,
+          "nodes": []
+        },
+        {
+          "title": "9.1.15 E8057 Device overload, current limit active",
+          "start_index": 288,
+          "end_index": 288,
+          "nodes": []
+        },
+        {
+          "title": "9.1.16 E8058 Drive system not ready for operation",
+          "start_index": 289,
+          "end_index": 289,
+          "nodes": []
+        },
+        {
+          "title": "9.1.17 E8260 Torque/force command value limit active",
+          "start_index": 289,
+          "end_index": 289,
+          "nodes": []
+        },
+        {
+          "title": "9.1.18 E8802 PLL is not synchronized",
+          "start_index": 290,
+          "end_index": 290,
+          "nodes": []
+        },
+        {
+          "title": "9.1.19 E8814 Undervoltage in mains",
+          "start_index": 291,
+          "end_index": 291,
+          "nodes": []
+        },
+        {
+          "title": "9.1.20 E8815 Overvoltage in mains",
+          "start_index": 292,
+          "end_index": 292,
+          "nodes": []
+        },
+        {
+          "title": "9.1.21 E8818 Phase failure",
+          "start_index": 292,
+          "end_index": 292,
+          "nodes": []
+        },
+        {
+          "title": "9.1.22 E8819 Mains failure",
+          "start_index": 293,
+          "end_index": 293,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "9.2 Warnings of Category E4xxx",
+      "start_index": 294,
+      "end_index": 301,
+      "nodes": [
+        {
+          "title": "9.2.1 E4001 Double MST failure shutdown",
+          "start_index": 294,
+          "end_index": 294,
+          "nodes": []
+        },
+        {
+          "title": "9.2.2 E4002 Double MDT failure shutdown",
+          "start_index": 295,
+          "end_index": 295,
+          "nodes": []
+        },
+        {
+          "title": "9.2.3 E4005 No command value input via master communication",
+          "start_index": 296,
+          "end_index": 296,
+          "nodes": []
+        },
+        {
+          "title": "9.2.4 E4006 Communication module overload",
+          "start_index": 297,
+          "end_index": 297,
+          "nodes": []
+        },
+        {
+          "title": "9.2.5 E4007 SERCOS III: Consumer connection failed",
+          "start_index": 297,
+          "end_index": 297,
+          "nodes": []
+        },
+        {
+          "title": "9.2.6 E4008 Invalid addressing command value data container A",
+          "start_index": 297,
+          "end_index": 297,
+          "nodes": []
+        },
+        {
+          "title": "9.2.7 E4009 Invalid addressing actual value data container A",
+          "start_index": 298,
+          "end_index": 298,
+          "nodes": []
+        },
+        {
+          "title": "9.2.8 E4010 Slave not scanned or address 0",
+          "start_index": 298,
+          "end_index": 298,
+          "nodes": []
+        },
+        {
+          "title": "9.2.9 E4011 Communication watchdog: Overload of cyclic communication",
+          "start_index": 299,
+          "end_index": 299,
+          "nodes": []
+        },
+        {
+          "title": "9.2.10 E4012 Maximum number of CCD slaves exceeded",
+          "start_index": 299,
+          "end_index": 299,
+          "nodes": []
+        },
+        {
+          "title": "9.2.11 E4013 Incorrect CCD addressing",
+          "start_index": 299,
+          "end_index": 299,
+          "nodes": []
+        },
+        {
+          "title": "9.2.12 E4014 Incorrect phase switch of CCD slaves",
+          "start_index": 300,
+          "end_index": 300,
+          "nodes": []
+        },
+        {
+          "title": "9.2.13 E4016 CCD: Topology error",
+          "start_index": 301,
+          "end_index": 301,
+          "nodes": []
+        },
+        {
+          "title": "9.2.14 E4017 CCD: Unknown I/O configuration",
+          "start_index": 301,
+          "end_index": 301,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "9.3 Possible Warnings When Operating Safety Technology (E3xxx)",
+      "start_index": 302,
+      "end_index": 309,
+      "nodes": [
+        {
+          "title": "9.3.1 Behavior in Case a Safety Technology Warning Occurs",
+          "start_index": 302,
+          "end_index": 302,
+          "nodes": []
+        },
+        {
+          "title": "9.3.2 E3100 Error when checking input signals",
+          "start_index": 302,
+          "end_index": 302,
+          "nodes": []
+        },
+        {
+          "title": "9.3.3 E3101 Error when checking acknowledgment signal",
+          "start_index": 303,
+          "end_index": 303,
+          "nodes": []
+        },
+        {
+          "title": "9.3.4 E3102 Actual position values validation error",
+          "start_index": 304,
+          "end_index": 304,
+          "nodes": []
+        },
+        {
+          "title": "9.3.5 E3103 Dynamization failed",
+          "start_index": 304,
+          "end_index": 304,
+          "nodes": []
+        },
+        {
+          "title": "9.3.6 E3104 Safety parameters validation error",
+          "start_index": 305,
+          "end_index": 305,
+          "nodes": []
+        },
+        {
+          "title": "9.3.7 E3105 Validation error of safe operation mode",
+          "start_index": 305,
+          "end_index": 305,
+          "nodes": []
+        },
+        {
+          "title": "9.3.8 E3106 System error safety technology",
+          "start_index": 306,
+          "end_index": 306,
+          "nodes": []
+        },
+        {
+          "title": "9.3.9 E3107 Safe reference missing",
+          "start_index": 307,
+          "end_index": 307,
+          "nodes": []
+        },
+        {
+          "title": "9.3.10 E3108 Safely-monitored deceleration exceeded",
+          "start_index": 307,
+          "end_index": 307,
+          "nodes": []
+        },
+        {
+          "title": "9.3.11 E3110 Time interval of forced dynamization exceeded",
+          "start_index": 308,
+          "end_index": 308,
+          "nodes": []
+        },
+        {
+          "title": "9.3.12 E3115 Prewarning, end of brake check time interval",
+          "start_index": 309,
+          "end_index": 309,
+          "nodes": []
+        },
+        {
+          "title": "9.3.13 E3116 Nominal load torque of holding system reached",
+          "start_index": 309,
+          "end_index": 309,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "9.4 Non-Fatal Warnings (E2xxx)",
+      "start_index": 310,
+      "end_index": 340,
+      "nodes": [
+        {
+          "title": "9.4.1 Behavior in Case a Non-Fatal Warning Occurs",
+          "start_index": 310,
+          "end_index": 310,
+          "nodes": []
+        },
+        {
+          "title": "9.4.2 E2010 Position control with encoder 2 not possible",
+          "start_index": 310,
+          "end_index": 310,
+          "nodes": []
+        },
+        {
+          "title": "9.4.3 E2011 PLC - Warning no. 1",
+          "start_index": 310,
+          "end_index": 310,
+          "nodes": []
+        },
+        {
+          "title": "9.4.4 E2012 PLC - Warning no. 2",
+          "start_index": 311,
+          "end_index": 311,
+          "nodes": []
+        },
+        {
+          "title": "9.4.5 E2013 PLC - Warning no. 3",
+          "start_index": 311,
+          "end_index": 311,
+          "nodes": []
+        },
+        {
+          "title": "9.4.6 E2014 PLC - Warning no. 4",
+          "start_index": 311,
+          "end_index": 311,
+          "nodes": []
+        },
+        {
+          "title": "9.4.7 E2015 PLC - Warning no. 5",
+          "start_index": 312,
+          "end_index": 312,
+          "nodes": []
+        },
+        {
+          "title": "9.4.8 E2016 PLC - Warning no. 6",
+          "start_index": 312,
+          "end_index": 312,
+          "nodes": []
+        },
+        {
+          "title": "9.4.9 E2017 PLC - Warning no. 7",
+          "start_index": 312,
+          "end_index": 312,
+          "nodes": []
+        },
+        {
+          "title": "9.4.10 E2021 Motor temperature outside of measuring range",
+          "start_index": 313,
+          "end_index": 313,
+          "nodes": []
+        },
+        {
+          "title": "9.4.11 E2026 Undervoltage in power section",
+          "start_index": 314,
+          "end_index": 314,
+          "nodes": []
+        },
+        {
+          "title": "9.4.12 E2040 Device overtemperature 2 prewarning",
+          "start_index": 315,
+          "end_index": 315,
+          "nodes": []
+        },
+        {
+          "title": "9.4.13 E2047 Interpolation velocity = 0",
+          "start_index": 315,
+          "end_index": 315,
+          "nodes": []
+        },
+        {
+          "title": "9.4.14 E2048 Interpolation acceleration = 0",
+          "start_index": 316,
+          "end_index": 316,
+          "nodes": []
+        },
+        {
+          "title": "9.4.15 E2049 Positioning velocity >= limit value",
+          "start_index": 317,
+          "end_index": 317,
+          "nodes": []
+        },
+        {
+          "title": "9.4.16 E2050 Device overtemp. prewarning",
+          "start_index": 318,
+          "end_index": 318,
+          "nodes": []
+        },
+        {
+          "title": "9.4.17 E2051 Motor overtemp. prewarning",
+          "start_index": 319,
+          "end_index": 319,
+          "nodes": []
+        },
+        {
+          "title": "9.4.18 E2053 Target position out of travel range",
+          "start_index": 319,
+          "end_index": 320,
+          "nodes": []
+        },
+        {
+          "title": "9.4.19 E2054 Not homed",
+          "start_index": 321,
+          "end_index": 321,
+          "nodes": []
+        },
+        {
+          "title": "9.4.20 E2055 Feedrate override S-0-0108 = 0",
+          "start_index": 321,
+          "end_index": 321,
+          "nodes": []
+        },
+        {
+          "title": "9.4.21 E2056 Torque limit = 0",
+          "start_index": 322,
+          "end_index": 322,
+          "nodes": []
+        },
+        {
+          "title": "9.4.22 E2058 Selected positioning block has not been programmed",
+          "start_index": 323,
+          "end_index": 323,
+          "nodes": []
+        },
+        {
+          "title": "9.4.23 E2059 Velocity command value limit active",
+          "start_index": 324,
+          "end_index": 324,
+          "nodes": []
+        },
+        {
+          "title": "9.4.24 E2061 Device overload prewarning",
+          "start_index": 324,
+          "end_index": 324,
+          "nodes": []
+        },
+        {
+          "title": "9.4.25 E2063 Velocity command value > limit value",
+          "start_index": 325,
+          "end_index": 325,
+          "nodes": []
+        },
+        {
+          "title": "9.4.26 E2064 Target position out of num. range",
+          "start_index": 326,
+          "end_index": 326,
+          "nodes": []
+        },
+        {
+          "title": "9.4.27 E2069 Holding brake torque too low",
+          "start_index": 326,
+          "end_index": 326,
+          "nodes": []
+        },
+        {
+          "title": "9.4.28 E2070 Acceleration limit active",
+          "start_index": 327,
+          "end_index": 327,
+          "nodes": []
+        },
+        {
+          "title": "9.4.29 E2074 Encoder 1: Encoder signals disturbed",
+          "start_index": 328,
+          "end_index": 328,
+          "nodes": []
+        },
+        {
+          "title": "9.4.30 E2075 Encoder 2: Encoder signals disturbed",
+          "start_index": 328,
+          "end_index": 328,
+          "nodes": []
+        },
+        {
+          "title": "9.4.31 E2076 Measuring encoder: Encoder signals disturbed",
+          "start_index": 329,
+          "end_index": 329,
+          "nodes": []
+        },
+        {
+          "title": "9.4.32 E2077 Absolute encoder monitoring, motor encoder (encoder alarm)",
+          "start_index": 330,
+          "end_index": 330,
+          "nodes": []
+        },
+        {
+          "title": "9.4.33 E2078 Absolute encoder monitoring, opt. encoder (encoder alarm)",
+          "start_index": 331,
+          "end_index": 331,
+          "nodes": []
+        },
+        {
+          "title": "9.4.34 E2079 Absolute enc. monitoring, measuring encoder (encoder alarm)",
+          "start_index": 331,
+          "end_index": 331,
+          "nodes": []
+        },
+        {
+          "title": "9.4.35 E2086 Prewarning supply module overload",
+          "start_index": 332,
+          "end_index": 332,
+          "nodes": []
+        },
+        {
+          "title": "9.4.36 E2092 Internal synchronization defective",
+          "start_index": 332,
+          "end_index": 332,
+          "nodes": []
+        },
+        {
+          "title": "9.4.37 E2100 Positioning velocity of master axis generator too high",
+          "start_index": 333,
+          "end_index": 333,
+          "nodes": []
+        },
+        {
+          "title": "9.4.38 E2101 Acceleration of master axis generator is zero",
+          "start_index": 334,
+          "end_index": 334,
+          "nodes": []
+        },
+        {
+          "title": "9.4.39 E2140 CCD error at node",
+          "start_index": 334,
+          "end_index": 334,
+          "nodes": []
+        },
+        {
+          "title": "9.4.40 E2270 Analog input 1 or 2, wire break",
+          "start_index": 334,
+          "end_index": 334,
+          "nodes": []
+        },
+        {
+          "title": "9.4.41 E2802 HW control of braking resistor",
+          "start_index": 335,
+          "end_index": 335,
+          "nodes": []
+        },
+        {
+          "title": "9.4.42 E2810 Drive system not ready for operation",
+          "start_index": 336,
+          "end_index": 336,
+          "nodes": []
+        },
+        {
+          "title": "9.4.43 E2814 Undervoltage in mains",
+          "start_index": 336,
+          "end_index": 336,
+          "nodes": []
+        },
+        {
+          "title": "9.4.44 E2816 Undervoltage in power section",
+          "start_index": 337,
+          "end_index": 337,
+          "nodes": []
+        },
+        {
+          "title": "9.4.45 E2818 Phase failure",
+          "start_index": 337,
+          "end_index": 337,
+          "nodes": []
+        },
+        {
+          "title": "9.4.46 E2819 Mains failure",
+          "start_index": 338,
+          "end_index": 338,
+          "nodes": []
+        },
+        {
+          "title": "9.4.47 E2820 Braking resistor overload prewarning",
+          "start_index": 338,
+          "end_index": 338,
+          "nodes": []
+        },
+        {
+          "title": "9.4.48 E2829 Not ready for power on",
+          "start_index": 339,
+          "end_index": 340,
+          "nodes": []
+        }
+      ]
+    },
+    {
+      "title": "10 Diagnostic Command Messages",
+      "start_index": 341,
+      "end_index": 584,
+      "nodes": [
+        {
+          "title": "10.1 Commands",
+          "start_index": 341,
+          "end_index": 367,
+          "nodes": [
+            {
+              "title": "10.1.1 C0100 Communication phase 3 transition check",
+              "start_index": 341,
+              "end_index": 341,
+              "nodes": []
+            },
+            {
+              "title": "10.1.2 C0200 Exit parameterization level procedure command",
+              "start_index": 341,
+              "end_index": 341,
+              "nodes": []
+            },
+            {
+              "title": "10.1.3 C0300 Set absolute position procedure command",
+              "start_index": 341,
+              "end_index": 341,
+              "nodes": []
+            },
+            {
+              "title": "10.1.4 C0400 Activate parameterization level 1 procedure command",
+              "start_index": 342,
+              "end_index": 342,
+              "nodes": []
+            },
+            {
+              "title": "10.1.5 C0500 Reset class 1 diagnostics, error reset",
+              "start_index": 342,
+              "end_index": 342,
+              "nodes": []
+            },
+            {
+              "title": "10.1.6 C0600 Drive-controlled homing procedure command",
+              "start_index": 342,
+              "end_index": 342,
+              "nodes": []
+            },
+            {
+              "title": "10.1.7 C0700 Load defaults proced. command (motor-spec. controller val.)",
+              "start_index": 343,
+              "end_index": 343,
+              "nodes": []
+            },
+            {
+              "title": "10.1.8 C0720 Load defaults procedure command (safety technology)",
+              "start_index": 344,
+              "end_index": 344,
+              "nodes": []
+            },
+            {
+              "title": "10.1.9 C0730 Load defaults procedure command (MLD)",
+              "start_index": 345,
+              "end_index": 345,
+              "nodes": []
+            },
+            {
+              "title": "10.1.10 C0740 Command Activate field bus profile settings",
+              "start_index": 345,
+              "end_index": 345,
+              "nodes": []
+            },
+            {
+              "title": "10.1.11 C0750 Load defaults procedure command (factory settings)",
+              "start_index": 346,
+              "end_index": 346,
+              "nodes": []
+            },
+            {
+              "title": "10.1.12 C0800 Load basic parameters command",
+              "start_index": 346,
+              "end_index": 346,
+              "nodes": []
+            },
+            {
+              "title": "10.1.13 C0900 Position spindle command",
+              "start_index": 347,
+              "end_index": 347,
+              "nodes": []
+            },
+            {
+              "title": "10.1.14 C1200 Commutation offset setting command",
+              "start_index": 347,
+              "end_index": 347,
+              "nodes": []
+            },
+            {
+              "title": "10.1.15 C1300 Positive stop drive procedure command",
+              "start_index": 347,
+              "end_index": 347,
+              "nodes": []
+            },
+            {
+              "title": "10.1.16 C1400 Command Get marker position",
+              "start_index": 348,
+              "end_index": 348,
+              "nodes": []
+            },
+            {
+              "title": "10.1.17 C1500 Cancel reference point procedure command",
+              "start_index": 348,
+              "end_index": 348,
+              "nodes": []
+            },
+            {
+              "title": "10.1.18 C1600 Parking axis command",
+              "start_index": 348,
+              "end_index": 348,
+              "nodes": []
+            },
+            {
+              "title": "10.1.19 C1700 Command measuring wheel mode",
+              "start_index": 349,
+              "end_index": 349,
+              "nodes": []
+            },
+            {
+              "title": "10.1.20 C1800 Command Drive optimization / command value box",
+              "start_index": 349,
+              "end_index": 349,
+              "nodes": []
+            },
+            {
+              "title": "10.1.21 C2000 Command Release motor holding brake",
+              "start_index": 349,
+              "end_index": 349,
+              "nodes": []
+            },
+            {
+              "title": "10.1.22 C2100 Command Holding system check",
+              "start_index": 350,
+              "end_index": 350,
+              "nodes": []
+            },
+            {
+              "title": "10.1.23 C2200 Backup working memory procedure command",
+              "start_index": 350,
+              "end_index": 350,
+              "nodes": []
+            },
+            {
+              "title": "10.1.24 C2300 Load working memory procedure command",
+              "start_index": 350,
+              "end_index": 350,
+              "nodes": []
+            },
+            {
+              "title": "10.1.25 C2400 Selectively backup working memory procedure command",
+              "start_index": 351,
+              "end_index": 351,
+              "nodes": []
+            },
+            {
+              "title": "10.1.26 C2500 Copy IDN from optional memory to internal memory",
+              "start_index": 351,
+              "end_index": 351,
+              "nodes": []
+            },
+            {
+              "title": "10.1.27 C2600 Copy IDN from internal memory to optional memory",
+              "start_index": 352,
+              "end_index": 352,
+              "nodes": []
+            },
+            {
+              "title": "10.1.28 C2800 Analog input adjustment command",
+              "start_index": 352,
+              "end_index": 352,
+              "nodes": []
+            },
+            {
+              "title": "10.1.29 C2900 Command Firmware update from MMC",
+              "start_index": 353,
+              "end_index": 353,
+              "nodes": []
+            },
+            {
+              "title": "10.1.30 C3000 Synchronize and store safety technology IDN",
+              "start_index": 353,
+              "end_index": 353,
+              "nodes": []
+            },
+            {
+              "title": "10.1.31 C3100 Recalculate actual value cycle",
+              "start_index": 354,
+              "end_index": 354,
+              "nodes": []
+            },
+            {
+              "title": "10.1.32 C3200 Command Calculate motor data",
+              "start_index": 354,
+              "end_index": 354,
+              "nodes": []
+            },
+            {
+              "title": "10.1.33 C3300 Set coordinate system procedure command",
+              "start_index": 354,
+              "end_index": 354,
+              "nodes": []
+            },
+            {
+              "title": "10.1.34 C3400 Shift coordinate system procedure command",
+              "start_index": 355,
+              "end_index": 355,
+              "nodes": []
+            },
+            {
+              "title": "10.1.35 C3500 Command Determine encoder correction values",
+              "start_index": 355,
+              "end_index": 355,
+              "nodes": []
+            },
+            {
+              "title": "10.1.36 C3600 Command Motor data identification",
+              "start_index": 355,
+              "end_index": 355,
+              "nodes": []
+            },
+            {
+              "title": "10.1.37 C3700 Manually unlocking the safety door",
+              "start_index": 356,
+              "end_index": 356,
+              "nodes": []
+            },
+            {
+              "title": "10.1.38 C3800 Command Apply motor holding brake",
+              "start_index": 356,
+              "end_index": 356,
+              "nodes": []
+            },
+            {
+              "title": "10.1.39 C3900 Command Holding brake resurfacing",
+              "start_index": 357,
+              "end_index": 357,
+              "nodes": []
+            },
+            {
+              "title": "10.1.40 C4000 Homing procedure command channel 2",
+              "start_index": 357,
+              "end_index": 357,
+              "nodes": []
+            },
+            {
+              "title": "10.1.41 C4100 Switch parameter set command",
+              "start_index": 357,
+              "end_index": 357,
+              "nodes": []
+            },
+            {
+              "title": "10.1.42 C4200 Drive-controlled oscillation command",
+              "start_index": 357,
+              "end_index": 357,
+              "nodes": []
+            },
+            {
+              "title": "10.1.43 C4300 NC-controlled homing procedure command",
+              "start_index": 358,
+              "end_index": 358,
+              "nodes": []
+            },
+            {
+              "title": "10.1.44 C4400 Calculate displacement procedure command",
+              "start_index": 358,
+              "end_index": 358,
+              "nodes": []
+            },
+            {
+              "title": "10.1.45 C4500 Displacement to referenced system procedure command",
+              "start_index": 358,
+              "end_index": 358,
+              "nodes": []
+            },
+            {
+              "title": "10.1.46 C4600 Command Calculate motor control parameters",
+              "start_index": 359,
+              "end_index": 359,
+              "nodes": []
+            },
+            {
+              "title": "10.1.47 C4700 Command Activate easy startup mode",
+              "start_index": 359,
+              "end_index": 359,
+              "nodes": []
+            },
+            {
+              "title": "10.1.48 C4800 Command Determine cogging torque compensation table",
+              "start_index": 359,
+              "end_index": 359,
+              "nodes": []
+            },
+            {
+              "title": "10.1.49 C4900 PLC command",
+              "start_index": 360,
+              "end_index": 360,
+              "nodes": []
+            },
+            {
+              "title": "10.1.50 C5200 Communication phase 4 transition check",
+              "start_index": 360,
+              "end_index": 360,
+              "nodes": []
+            },
+            {
+              "title": "10.1.51 C5300 SERCOS III: Command SYNC delay measurement",
+              "start_index": 360,
+              "end_index": 360,
+              "nodes": []
+            },
+            {
+              "title": "10.1.52 C5400 Command Save PLC retain data on MMC",
+              "start_index": 361,
+              "end_index": 361,
+              "nodes": []
+            },
+            {
+              "title": "10.1.53 C5500 Command Load PLC retain data from MMC",
+              "start_index": 361,
+              "end_index": 361,
+              "nodes": []
+            },
+            {
+              "title": "10.1.54 C5600 Command subsequent optimization of commutation offset",
+              "start_index": 362,
+              "end_index": 362,
+              "nodes": []
+            },
+            {
+              "title": "10.1.55 C5800 Command Apply redundant holding brake",
+              "start_index": 362,
+              "end_index": 362,
+              "nodes": []
+            },
+            {
+              "title": "10.1.56 C5900 Command Resurfacing of redundant holding brake",
+              "start_index": 362,
+              "end_index": 362,
+              "nodes": []
+            },
+            {
+              "title": "10.1.57 C6000 Set absolute position procedure command",
+              "start_index": 363,
+              "end_index": 363,
+              "nodes": []
+            },
+            {
+              "title": "10.1.58 C6100 Command Activate IP settings",
+              "start_index": 363,
+              "end_index": 363,
+              "nodes": []
+            },
+            {
+              "title": "10.1.59 C6200 Command Enabling SM without valid brake status",
+              "start_index": 364,
+              "end_index": 364,
+              "nodes": []
+            },
+            {
+              "title": "10.1.60 C6400 Reboot command",
+              "start_index": 365,
+              "end_index": 365,
+              "nodes": []
+            },
+            {
+              "title": "10.1.61 C6500 Save operating data on backup memory",
+              "start_index": 365,
+              "end_index": 365,
+              "nodes": []
+            },
+            {
+              "title": "10.1.62 C6600 Restore operating data from backup memory",
+              "start_index": 365,
+              "end_index": 365,
+              "nodes": []
+            },
+            {
+              "title": "10.1.63 C7000 CCD: Command adjust slave addresses",
+              "start_index": 366,
+              "end_index": 366,
+              "nodes": []
+            },
+            {
+              "title": "10.1.64 C7100 CCD: Command Close ring",
+              "start_index": 366,
+              "end_index": 366,
+              "nodes": []
+            },
+            {
+              "title": "10.1.65 C7200 CCD: Command Apply I/O configuration",
+              "start_index": 366,
+              "end_index": 366,
+              "nodes": []
+            },
+            {
+              "title": "10.1.66 C7400 CCD: Switching to phase 2",
+              "start_index": 367,
+              "end_index": 367,
+              "nodes": []
+            },
+            {
+              "title": "10.1.67 C7500 CCD: Switching to phase 4",
+              "start_index": 367,
+              "end_index": 367,
+              "nodes": []
+            },
+            {
+              "title": "10.1.68 C7600 Command Create parameter image",
+              "start_index": 367,
+              "end_index": 367,
+              "nodes": []
+            }
+          ]
+        },
+        {
+          "title": "10.2 Command Errors",
+          "start_index": 368,
+          "end_index": 534,
+          "nodes": [
+            {
+              "title": "10.2.1 Clearing Command Errors",
+              "start_index": 368,
+              "end_index": 368,
+              "nodes": []
+            },
+            {
+              "title": "10.2.2 C0101 Invalid parameters (-> S-0-0021)",
+              "start_index": 368,
+              "end_index": 368,
+              "nodes": []
+            },
+            {
+              "title": "10.2.3 C0102 Limit error in parameter (-> S-0-0021)",
+              "start_index": 368,
+              "end_index": 368,
+              "nodes": []
+            },
+            {
+              "title": "10.2.4 C0103 Parameter conversion error (->S-0-0021)",
+              "start_index": 369,
+              "end_index": 369,
+              "nodes": []
+            },
+            {
+              "title": "10.2.5 C0104 Config. IDN for MDT not configurable",
+              "start_index": 369,
+              "end_index": 369,
+              "nodes": []
+            },
+            {
+              "title": "10.2.6 C0105 Maximum length for MDT exceeded",
+              "start_index": 370,
+              "end_index": 370,
+              "nodes": []
+            },
+            {
+              "title": "10.2.7 C0106 Config. IDNs for AT not configurable",
+              "start_index": 370,
+              "end_index": 370,
+              "nodes": []
+            },
+            {
+              "title": "10.2.8 C0107 Maximum length for AT exceeded",
+              "start_index": 371,
+              "end_index": 371,
+              "nodes": []
+            },
+            {
+              "title": "10.2.9 C0108 Time slot parameter > Sercos cycle time",
+              "start_index": 371,
+              "end_index": 371,
+              "nodes": []
+            },
+            {
+              "title": "10.2.10 C0109 Telegram offset unsuitable",
+              "start_index": 372,
+              "end_index": 372,
+              "nodes": []
+            },
+            {
+              "title": "10.2.11 C0110 Length of MDT (S-0-0010) odd",
+              "start_index": 373,
+              "end_index": 373,
+              "nodes": []
+            },
+            {
+              "title": "10.2.12 C0111 ID9 + Record length - 1 > length MDT (S-0-0010)",
+              "start_index": 374,
+              "end_index": 374,
+              "nodes": []
+            },
+            {
+              "title": "10.2.13 C0112 TNcyc (S-0-0001) or TScyc (S-0-0002) error",
+              "start_index": 374,
+              "end_index": 374,
+              "nodes": []
+            },
+            {
+              "title": "10.2.14 C0113 Relation TNcyc (S-0-0001) to TScyc (S-0-0002) error",
+              "start_index": 375,
+              "end_index": 375,
+              "nodes": []
+            },
+            {
+              "title": "10.2.15 C0114 T4 > TScyc (S-0-0002) - T4min (S-0-0005)",
+              "start_index": 375,
+              "end_index": 375,
+              "nodes": []
+            },
+            {
+              "title": "10.2.16 C0115 T2 too small",
+              "start_index": 376,
+              "end_index": 376,
+              "nodes": []
+            },
+            {
+              "title": "10.2.17 C0116 T3 (S-0-0008) within MDT (S-0-0089 + S-0-0010)",
+              "start_index": 376,
+              "end_index": 376,
+              "nodes": []
+            },
+            {
+              "title": "10.2.18 C0118 Order of cyclic command value configuration incorrect",
+              "start_index": 377,
+              "end_index": 377,
+              "nodes": []
+            },
+            {
+              "title": "10.2.19 C0119 Max. travel range too large",
+              "start_index": 377,
+              "end_index": 377,
+              "nodes": []
+            },
+            {
+              "title": "10.2.20 C0120 Error when reading encoder data => motor encoder",
+              "start_index": 378,
+              "end_index": 378,
+              "nodes": []
+            },
+            {
+              "title": "10.2.21 C0121 Incorrect parameterization of motor encoder (hardware)",
+              "start_index": 378,
+              "end_index": 402,
+              "nodes": []
+            },
+            {
+              "title": "10.2.68 C0220 Error when initializing position of encoder 1",
+              "start_index": 403,
+              "end_index": 403,
+              "nodes": []
+            },
+            {
+              "title": "10.2.69 C0221 Initialization velocity encoder 1 too high",
+              "start_index": 404,
+              "end_index": 404,
+              "nodes": []
+            },
+            {
+              "title": "10.2.70 C0223 Invalid settings for controller cycle times",
+              "start_index": 404,
+              "end_index": 404,
+              "nodes": []
+            },
+            {
+              "title": "10.2.71 C0224 Error when initializing position of encoder 2",
+              "start_index": 404,
+              "end_index": 404,
+              "nodes": []
+            },
+            {
+              "title": "10.2.72 C0225 Initialization velocity encoder 2 too high",
+              "start_index": 405,
+              "end_index": 405,
+              "nodes": []
+            },
+            {
+              "title": "10.2.73 C0227 Error when initializing position of measuring encoder",
+              "start_index": 405,
+              "end_index": 405,
+              "nodes": []
+            },
+            {
+              "title": "10.2.74 C0228 Initialization velocity measuring encoder too high",
+              "start_index": 406,
+              "end_index": 406,
+              "nodes": []
+            },
+            {
+              "title": "10.2.75 C0229 Field bus: IDN for cycl. command val. not configurable",
+              "start_index": 407,
+              "end_index": 407,
+              "nodes": []
+            },
+            {
+              "title": "10.2.76 C0230 Field bus: Max. length for cycl. command val. exceeded",
+              "start_index": 407,
+              "end_index": 407,
+              "nodes": []
+            },
+            {
+              "title": "10.2.77 C0231 Field bus: IDN for cycl. actual val. not configurable",
+              "start_index": 407,
+              "end_index": 407,
+              "nodes": []
+            },
+            {
+              "title": "10.2.78 C0232 Field bus: Length for cycl. actual values exceeded",
+              "start_index": 408,
+              "end_index": 408,
+              "nodes": []
+            },
+            {
+              "title": "10.2.79 C0233 Field bus: Tcyc (P-0-4076) incorrect",
+              "start_index": 408,
+              "end_index": 408,
+              "nodes": []
+            },
+            {
+              "title": "10.2.80 C0234 Field bus: P-0-4077 missing for cycl. command values",
+              "start_index": 409,
+              "end_index": 409,
+              "nodes": []
+            },
+            {
+              "title": "10.2.81 C0238 Order of cyclic command value configuration incorrect",
+              "start_index": 409,
+              "end_index": 409,
+              "nodes": []
+            },
+            {
+              "title": "10.2.82 C0239 IDN for command value data container not allowed",
+              "start_index": 410,
+              "end_index": 410,
+              "nodes": []
+            },
+            {
+              "title": "10.2.83 C0240 IDN for actual value data container not allowed",
+              "start_index": 410,
+              "end_index": 410,
+              "nodes": []
+            },
+            {
+              "title": "10.2.84 C0241 Incorrect parameterization of motion task",
+              "start_index": 411,
+              "end_index": 411,
+              "nodes": []
+            },
+            {
+              "title": "10.2.85 C0242 Multiple configuration of a parameter (->S-0-0423)",
+              "start_index": 411,
+              "end_index": 412,
+              "nodes": []
+            },
+            {
+              "title": "10.2.86 C0243 Brake check function not possible",
+              "start_index": 413,
+              "end_index": 413,
+              "nodes": []
+            },
+            {
+              "title": "10.2.87 C0244 Act. modulo value cycle greater than max. travel range",
+              "start_index": 414,
+              "end_index": 414,
+              "nodes": []
+            },
+            {
+              "title": "10.2.88 C0245 Operation mode configuration (->S-0-0423) not allowed",
+              "start_index": 415,
+              "end_index": 415,
+              "nodes": []
+            },
+            {
+              "title": "10.2.89 C0246 Trav. range lim. switch not ass. to dig. input",
+              "start_index": 416,
+              "end_index": 416,
+              "nodes": []
+            },
+            {
+              "title": "10.2.90 C0247 Dig. output already assigned to other axis",
+              "start_index": 417,
+              "end_index": 417,
+              "nodes": []
+            },
+            {
+              "title": "10.2.91 C0248 Dig. input assigned differently to axes",
+              "start_index": 417,
+              "end_index": 417,
+              "nodes": []
+            },
+            {
+              "title": "10.2.92 C0249 Dig. I/Os: Bit number too large",
+              "start_index": 418,
+              "end_index": 418,
+              "nodes": []
+            },
+            {
+              "title": "10.2.93 C0250 Probe inputs incorrectly configured",
+              "start_index": 418,
+              "end_index": 418,
+              "nodes": []
+            },
+            {
+              "title": "10.2.94 C0251 Error during synchronization to master communication",
+              "start_index": 419,
+              "end_index": 419,
+              "nodes": []
+            },
+            {
+              "title": "10.2.95 C0252 Incorrect MLD initialization (write access->S-0-0423)",
+              "start_index": 419,
+              "end_index": 419,
+              "nodes": []
+            },
+            {
+              "title": "10.2.96 C0253 Error in combination operation mode - encoder (->S-0-0423)",
+              "start_index": 420,
+              "end_index": 420,
+              "nodes": []
+            },
+            {
+              "title": "10.2.97 C0254 Configuration error PROFIsafe",
+              "start_index": 420,
+              "end_index": 420,
+              "nodes": []
+            },
+            {
+              "title": "10.2.98 C0255 Safety command for system init. incorrect",
+              "start_index": 421,
+              "end_index": 421,
+              "nodes": []
+            },
+            {
+              "title": "10.2.99 C0256 Safety technology configuration error",
+              "start_index": 421,
+              "end_index": 421,
+              "nodes": []
+            },
+            {
+              "title": "10.2.100 C0257 Error in safety technology encoder initialization",
+              "start_index": 422,
+              "end_index": 422,
+              "nodes": []
+            },
+            {
+              "title": "10.2.101 C0258 Error in relation TNcyc (S-0-0001) to fine interpol",
+              "start_index": 423,
+              "end_index": 423,
+              "nodes": []
+            },
+            {
+              "title": "10.2.102 C0259 MLD configuration error (->S-0-0423)",
+              "start_index": 423,
+              "end_index": 423,
+              "nodes": []
+            },
+            {
+              "title": "10.2.103 C0260 Incremental enc. emulator resol. cannot be displayed",
+              "start_index": 424,
+              "end_index": 424,
+              "nodes": []
+            },
+            {
+              "title": "10.2.104 C0261 Emulator (P-0-0902) activated for both axes",
+              "start_index": 425,
+              "end_index": 425,
+              "nodes": []
+            },
+            {
+              "title": "10.2.105 C0265 Incorrect CCD address configuration",
+              "start_index": 425,
+              "end_index": 425,
+              "nodes": []
+            },
+            {
+              "title": "10.2.106 C0266 Incorrect CCD phase switch",
+              "start_index": 426,
+              "end_index": 426,
+              "nodes": []
+            },
+            {
+              "title": "10.2.107 C0267 CCD timeout phase switch",
+              "start_index": 426,
+              "end_index": 426,
+              "nodes": []
+            },
+            {
+              "title": "10.2.108 C0270 Error when reading encoder data => motor encoder",
+              "start_index": 427,
+              "end_index": 427,
+              "nodes": []
+            },
+            {
+              "title": "10.2.109 C0271 Incorrect parameterization of motor encoder (hardware)",
+              "start_index": 428,
+              "end_index": 428,
+              "nodes": []
+            },
+            {
+              "title": "10.2.110 C0272 Incorr. parameteriz. of motor enc. (mechanical system)",
+              "start_index": 428,
+              "end_index": 428,
+              "nodes": []
+            },
+            {
+              "title": "10.2.111 C0273 Modulo value for motor encoder cannot be displayed",
+              "start_index": 429,
+              "end_index": 429,
+              "nodes": []
+            },
+            {
+              "title": "10.2.112 C0274 Motor encoder unknown",
+              "start_index": 429,
+              "end_index": 429,
+              "nodes": []
+            },
+            {
+              "title": "10.2.113 C0275 Error when reading encoder data => optional encoder",
+              "start_index": 430,
+              "end_index": 430,
+              "nodes": []
+            },
+            {
+              "title": "10.2.114 C0276 Incorrect parameterization of optional enc. (hardware)",
+              "start_index": 430,
+              "end_index": 430,
+              "nodes": []
+            },
+            {
+              "title": "10.2.115 C0277 Incorr. parameteriz. of opt. enc. (mechanical system)",
+              "start_index": 431,
+              "end_index": 431,
+              "nodes": []
+            },
+            {
+              "title": "10.2.116 C0278 Modulo value for optional encoder cannot be displayed",
+              "start_index": 431,
+              "end_index": 431,
+              "nodes": []
+            },
+            {
+              "title": "10.2.117 C0279 Optional encoder unknown",
+              "start_index": 432,
+              "end_index": 432,
+              "nodes": []
+            },
+            {
+              "title": "10.2.118 C0280 Maximum travel range cannot be displayed internally",
+              "start_index": 433,
+              "end_index": 433,
+              "nodes": []
+            },
+            {
+              "title": "10.2.119 C0281 Commutation via encoder-2 impossible",
+              "start_index": 433,
+              "end_index": 433,
+              "nodes": []
+            },
+            {
+              "title": "10.2.120 C0282 Sensorless posit. of synchr. motors, invalid ctrl parameters",
+              "start_index": 434,
+              "end_index": 434,
+              "nodes": []
+            },
+            {
+              "title": "10.2.121 C0283 Error during initialization of motor control (->S-0-0423)",
+              "start_index": 434,
+              "end_index": 434,
+              "nodes": []
+            },
+            {
+              "title": "10.2.122 C0284 Invalid motor data in encoder memory (->S-0-0423)",
+              "start_index": 435,
+              "end_index": 435,
+              "nodes": []
+            },
+            {
+              "title": "10.2.123 C0285 Type of construction of motor P-0-4014 incorrect",
+              "start_index": 436,
+              "end_index": 436,
+              "nodes": []
+            },
+            {
+              "title": "10.2.124 C0286 Several motor encoders connected",
+              "start_index": 437,
+              "end_index": 437,
+              "nodes": []
+            },
+            {
+              "title": "10.2.125 C0287 Error during initialization of motor data (->S-0-0423)",
+              "start_index": 437,
+              "end_index": 438,
+              "nodes": []
+            },
+            {
+              "title": "10.2.126 C0288 Rotary scaling not allowed",
+              "start_index": 439,
+              "end_index": 439,
+              "nodes": []
+            },
+            {
+              "title": "10.2.127 C0289 Error at init. of synchr. motor with reluctance torque",
+              "start_index": 439,
+              "end_index": 439,
+              "nodes": []
+            },
+            {
+              "title": "10.2.128 C0290 Error when reading encoder data => measuring encoder",
+              "start_index": 440,
+              "end_index": 440,
+              "nodes": []
+            },
+            {
+              "title": "10.2.129 C0291 Incorr. parameterization of measuring enc. (hardware)",
+              "start_index": 441,
+              "end_index": 441,
+              "nodes": []
+            },
+            {
+              "title": "10.2.130 C0292 Measuring encoder unknown",
+              "start_index": 442,
+              "end_index": 442,
+              "nodes": []
+            },
+            {
+              "title": "10.2.131 C0293 Modulo value for measuring encoder cannot be displayed",
+              "start_index": 442,
+              "end_index": 442,
+              "nodes": []
+            },
+            {
+              "title": "10.2.132 C0294 Incorrect measuring encoder configuration",
+              "start_index": 443,
+              "end_index": 443,
+              "nodes": []
+            },
+            {
+              "title": "10.2.133 C0298 Impossible to exit parameterization level",
+              "start_index": 443,
+              "end_index": 443,
+              "nodes": []
+            },
+            {
+              "title": "10.2.134 C0299 Configuration changed. Restart",
+              "start_index": 444,
+              "end_index": 444,
+              "nodes": []
+            },
+            {
+              "title": "10.2.135 C0301 Measuring system unavailable",
+              "start_index": 444,
+              "end_index": 444,
+              "nodes": []
+            },
+            {
+              "title": "10.2.136 C0302 Absolute evaluation of measuring system impossible",
+              "start_index": 445,
+              "end_index": 445,
+              "nodes": []
+            },
+            {
+              "title": "10.2.137 C0303 Absolute encoder offset cannot be saved",
+              "start_index": 445,
+              "end_index": 445,
+              "nodes": []
+            },
+            {
+              "title": "10.2.138 C0401 Switching not allowed",
+              "start_index": 446,
+              "end_index": 446,
+              "nodes": []
+            },
+            {
+              "title": "10.2.139 C0403 Switching to CCD phase 2 impossible",
+              "start_index": 446,
+              "end_index": 446,
+              "nodes": []
+            },
+            {
+              "title": "10.2.140 C0501 Error clearing only in parameter mode",
+              "start_index": 447,
+              "end_index": 447,
+              "nodes": []
+            },
+            {
+              "title": "10.2.141 C0601 Homing only possible with drive enable",
+              "start_index": 447,
+              "end_index": 447,
+              "nodes": []
+            },
+            {
+              "title": "10.2.142 C0602 Distance home switch - reference mark erroneous",
+              "start_index": 448,
+              "end_index": 448,
+              "nodes": []
+            },
+            {
+              "title": "10.2.143 Homing impossible with optional encoder",
+              "start_index": 448,
+              "end_index": 448,
+              "nodes": []
+            },
+            {
+              "title": "10.2.144 Homing impossible with absolute encoder",
+              "start_index": 449,
+              "end_index": 449,
+              "nodes": []
+            },
+            {
+              "title": "10.2.145 Reference mark not detected",
+              "start_index": 449,
+              "end_index": 449,
+              "nodes": []
+            },
+            {
+              "title": "10.2.146 C0607 Reference cam input not assigned",
+              "start_index": 450,
+              "end_index": 450,
+              "nodes": []
+            },
+            {
+              "title": "10.2.147 C0608 Pos. stop a. HW lim. switch not allowed f. modulo axes",
+              "start_index": 450,
+              "end_index": 450,
+              "nodes": []
+            },
+            {
+              "title": "10.2.148 C0609 Different travel directions parameterized",
+              "start_index": 450,
+              "end_index": 450,
+              "nodes": []
+            },
+            {
+              "title": "10.2.149 C0610 Absolute encoder offset could not be saved",
+              "start_index": 451,
+              "end_index": 451,
+              "nodes": []
+            },
+            {
+              "title": "10.2.150 C0702 Default parameters not available",
+              "start_index": 451,
+              "end_index": 451,
+              "nodes": []
+            },
+            {
+              "title": "10.2.151 C0703 Default parameters invalid",
+              "start_index": 452,
+              "end_index": 452,
+              "nodes": []
+            },
+            {
+              "title": "10.2.152 C0704 Parameters not copyable",
+              "start_index": 452,
+              "end_index": 452,
+              "nodes": []
+            },
+            {
+              "title": "10.2.153 C0706 Error when reading the controller parameters",
+              "start_index": 453,
+              "end_index": 453,
+              "nodes": []
+            },
+            {
+              "title": "10.2.154 C0722 Parameter default value incorrect (-> S-0-0423)",
+              "start_index": 453,
+              "end_index": 453,
+              "nodes": []
+            },
+            {
+              "title": "10.2.155 C0723 Safety command for load defaults procedure incorrect",
+              "start_index": 454,
+              "end_index": 454,
+              "nodes": []
+            },
+            {
+              "title": "10.2.156 C0724 Timeout of safety command for load defaults procedure",
+              "start_index": 454,
+              "end_index": 454,
+              "nodes": []
+            },
+            {
+              "title": "10.2.157 C0751 Parameter default value incorrect (-> S-0-0423)",
+              "start_index": 455,
+              "end_index": 455,
+              "nodes": []
+            },
+            {
+              "title": "10.2.158 C0752 Locked with password",
+              "start_index": 456,
+              "end_index": 456,
+              "nodes": []
+            },
+            {
+              "title": "10.2.159 C0799 An invalid index was set",
+              "start_index": 456,
+              "end_index": 456,
+              "nodes": []
+            },
+            {
+              "title": "10.2.160 C0851 Parameter default value incorrect (-> S-0-0021)",
+              "start_index": 457,
+              "end_index": 457,
+              "nodes": []
+            },
+            {
+              "title": "10.2.161 C0852 Locked with password",
+              "start_index": 457,
+              "end_index": 457,
+              "nodes": []
+            },
+            {
+              "title": "10.2.162 C0902 Spindle positioning requires drive enable",
+              "start_index": 457,
+              "end_index": 457,
+              "nodes": []
+            },
+            {
+              "title": "10.2.163 C0903 Error during initialization",
+              "start_index": 458,
+              "end_index": 458,
+              "nodes": []
+            },
+            {
+              "title": "10.2.164 C0906 Error during search for zero pulse",
+              "start_index": 458,
+              "end_index": 458,
+              "nodes": []
+            },
+            {
+              "title": "10.2.165 C1204 Error in offset calculation",
+              "start_index": 459,
+              "end_index": 459,
+              "nodes": []
+            },
+            {
+              "title": "10.2.166 C1208 No adjustment with asynchronous motor",
+              "start_index": 459,
+              "end_index": 459,
+              "nodes": []
+            },
+            {
+              "title": "10.2.167 C1209 Proceed to phase 4",
+              "start_index": 459,
+              "end_index": 459,
+              "nodes": []
+            },
+            {
+              "title": "10.2.168 C1211 Commutation offset could not be determined",
+              "start_index": 460,
+              "end_index": 460,
+              "nodes": []
+            },
+            {
+              "title": "10.2.169 C1212 Motion range exceeded during commutation",
+              "start_index": 460,
+              "end_index": 460,
+              "nodes": []
+            },
+            {
+              "title": "10.2.170 C1214 Command only possible with linear synchronous motor",
+              "start_index": 461,
+              "end_index": 461,
+              "nodes": []
+            },
+            {
+              "title": "10.2.171 C1215 Command only possible in 'bb'",
+              "start_index": 461,
+              "end_index": 461,
+              "nodes": []
+            },
+            {
+              "title": "10.2.172 C1216 Commutation determination not selected",
+              "start_index": 462,
+              "end_index": 462,
+              "nodes": []
+            },
+            {
+              "title": "10.2.173 C1217 Setting only possible in 'Ab'",
+              "start_index": 462,
+              "end_index": 462,
+              "nodes": []
+            },
+            {
+              "title": "10.2.174 C1218 Automatic commutation: Current too low",
+              "start_index": 462,
+              "end_index": 462,
+              "nodes": []
+            },
+            {
+              "title": "10.2.175 C1219 Automatic commutation: Overcurrent",
+              "start_index": 463,
+              "end_index": 463,
+              "nodes": []
+            },
+            {
+              "title": "10.2.176 C1220 Automatic commutation: Timeout",
+              "start_index": 464,
+              "end_index": 464,
+              "nodes": []
+            },
+            {
+              "title": "10.2.177 C1221 Automatic commutation: Iteration without result",
+              "start_index": 464,
+              "end_index": 464,
+              "nodes": []
+            },
+            {
+              "title": "10.2.178 C1222 Error when writing offset parameters",
+              "start_index": 465,
+              "end_index": 465,
+              "nodes": []
+            },
+            {
+              "title": "10.2.179 C1223 Command execution impossible",
+              "start_index": 465,
+              "end_index": 465,
+              "nodes": []
+            },
+            {
+              "title": "10.2.180 C1301 Class 1 diagnostics error at command start",
+              "start_index": 466,
+              "end_index": 466,
+              "nodes": []
+            },
+            {
+              "title": "10.2.181 C1402 Faulty reference mark signal",
+              "start_index": 466,
+              "end_index": 466,
+              "nodes": []
+            },
+            {
+              "title": "10.2.182 C1701 Measuring wheel mode not possible",
+              "start_index": 466,
+              "end_index": 466,
+              "nodes": []
+            },
+            {
+              "title": "10.2.183 C1801 Start requires drive enable",
+              "start_index": 467,
+              "end_index": 467,
+              "nodes": []
+            },
+            {
+              "title": "10.2.184 C1802 Motor feedback data not valid",
+              "start_index": 467,
+              "end_index": 467,
+              "nodes": []
+            },
+            {
+              "title": "10.2.185 C1803 Inertia detection failed",
+              "start_index": 468,
+              "end_index": 468,
+              "nodes": []
+            },
+            {
+              "title": "10.2.186 C1804 Automatic controller setting failed",
+              "start_index": 469,
+              "end_index": 469,
+              "nodes": []
+            },
+            {
+              "title": "10.2.187 C1805 Travel range invalid",
+              "start_index": 469,
+              "end_index": 469,
+              "nodes": []
+            },
+            {
+              "title": "10.2.188 C1806 Travel range exceeded",
+              "start_index": 470,
+              "end_index": 470,
+              "nodes": []
+            },
+            {
+              "title": "10.2.189 C1807 Determining travel range only via travel distance",
+              "start_index": 471,
+              "end_index": 471,
+              "nodes": []
+            },
+            {
+              "title": "10.2.190 C1808 Drive not homed",
+              "start_index": 471,
+              "end_index": 471,
+              "nodes": []
+            },
+            {
+              "title": "10.2.191 C2001 Command not enabled",
+              "start_index": 471,
+              "end_index": 471,
+              "nodes": []
+            },
+            {
+              "title": "10.2.192 C2101 Holding system check only possible with drive enable",
+              "start_index": 472,
+              "end_index": 472,
+              "nodes": []
+            },
+            {
+              "title": "10.2.193 C2103 Holding brake: Torque too low",
+              "start_index": 472,
+              "end_index": 472,
+              "nodes": []
+            },
+            {
+              "title": "10.2.194 C2104 Command execution impossible",
+              "start_index": 473,
+              "end_index": 473,
+              "nodes": []
+            },
+            {
+              "title": "10.2.195 C2105 Load of holding system greater than test torque",
+              "start_index": 473,
+              "end_index": 473,
+              "nodes": []
+            },
+            {
+              "title": "10.2.196 C2106 Test torque of holding system not reached",
+              "start_index": 474,
+              "end_index": 476,
+              "nodes": []
+            },
+            {
+              "title": "10.2.197 C2107 Redundant holding brake: Torque too low",
+              "start_index": 477,
+              "end_index": 477,
+              "nodes": []
+            },
+            {
+              "title": "10.2.198 C2108 Error when releasing the holding system",
+              "start_index": 477,
+              "end_index": 477,
+              "nodes": []
+            },
+            {
+              "title": "10.2.199 C2109 SBS: Test torque invalid",
+              "start_index": 478,
+              "end_index": 478,
+              "nodes": []
+            },
+            {
+              "title": "10.2.200 C2202 Error when writing data to non-volatile memory",
+              "start_index": 479,
+              "end_index": 479,
+              "nodes": []
+            },
+            {
+              "title": "10.2.201 C2301 Error when reading non-volatile memory",
+              "start_index": 479,
+              "end_index": 479,
+              "nodes": []
+            },
+            {
+              "title": "10.2.202 C2302 Error when converting parameters",
+              "start_index": 479,
+              "end_index": 479,
+              "nodes": []
+            },
+            {
+              "title": "10.2.203 C2402 Error when saving parameters",
+              "start_index": 480,
+              "end_index": 480,
+              "nodes": []
+            },
+            {
+              "title": "10.2.204 C2502 Error when accessing the MMC",
+              "start_index": 480,
+              "end_index": 480,
+              "nodes": []
+            },
+            {
+              "title": "10.2.205 C2504 Error when writing data to internal memory",
+              "start_index": 481,
+              "end_index": 481,
+              "nodes": []
+            },
+            {
+              "title": "10.2.206 C2602 Error when accessing the MMC",
+              "start_index": 482,
+              "end_index": 482,
+              "nodes": []
+            },
+            {
+              "title": "10.2.207 C2604 Error when reading the internal memory",
+              "start_index": 483,
+              "end_index": 483,
+              "nodes": []
+            },
+            {
+              "title": "10.2.208 C2801 Analog input not configured",
+              "start_index": 483,
+              "end_index": 483,
+              "nodes": []
+            },
+            {
+              "title": "10.2.209 C2802 Oscillations of input signal outside tolerance range",
+              "start_index": 484,
+              "end_index": 484,
+              "nodes": []
+            },
+            {
+              "title": "10.2.210 C2803 Measured values at zero point and max. value identical",
+              "start_index": 484,
+              "end_index": 484,
+              "nodes": []
+            },
+            {
+              "title": "10.2.211 C2804 Automatic adjustment failed",
+              "start_index": 485,
+              "end_index": 485,
+              "nodes": []
+            },
+            {
+              "title": "10.2.212 C2903 Error when accessing the MMC",
+              "start_index": 485,
+              "end_index": 485,
+              "nodes": []
+            },
+            {
+              "title": "10.2.213 C2904 Error when accessing the flash",
+              "start_index": 486,
+              "end_index": 486,
+              "nodes": []
+            },
+            {
+              "title": "10.2.214 C2905 Programmed firmware defective",
+              "start_index": 486,
+              "end_index": 486,
+              "nodes": []
+            },
+            {
+              "title": "10.2.215 C3001 Synchronization and storage failed",
+              "start_index": 487,
+              "end_index": 487,
+              "nodes": []
+            },
+            {
+              "title": "10.2.216 C3101 Act. modulo value cycle greater than max. travel range",
+              "start_index": 488,
+              "end_index": 488,
+              "nodes": []
+            },
+            {
+              "title": "10.2.217 C3102 Drive is still in drive enable",
+              "start_index": 488,
+              "end_index": 488,
+              "nodes": []
+            },
+            {
+              "title": "10.2.218 C3201 Incorrect input for current",
+              "start_index": 488,
+              "end_index": 488,
+              "nodes": []
+            },
+            {
+              "title": "10.2.219 C3202 Incorrect input for voltage",
+              "start_index": 489,
+              "end_index": 489,
+              "nodes": []
+            },
+            {
+              "title": "10.2.220 C3203 Incorrect input for frequency",
+              "start_index": 489,
+              "end_index": 489,
+              "nodes": []
+            },
+            {
+              "title": "10.2.221 C3204 Incorrect input for speed",
+              "start_index": 489,
+              "end_index": 489,
+              "nodes": []
+            },
+            {
+              "title": "10.2.222 C3205 Incorrect input for power factor",
+              "start_index": 490,
+              "end_index": 490,
+              "nodes": []
+            },
+            {
+              "title": "10.2.223 C3206 Incorrect input for power",
+              "start_index": 490,
+              "end_index": 490,
+              "nodes": []
+            },
+            {
+              "title": "10.2.224 C3207 Type plate list incomplete",
+              "start_index": 491,
+              "end_index": 491,
+              "nodes": []
+            },
+            {
+              "title": "10.2.225 C3208 Error when writing parameters (->S-0-0423)",
+              "start_index": 491,
+              "end_index": 491,
+              "nodes": []
+            },
+            {
+              "title": "10.2.226 C3209 Command execution impossible",
+              "start_index": 491,
+              "end_index": 491,
+              "nodes": []
+            },
+            {
+              "title": "10.2.227 C3501 Acquisition velocity not allowed",
+              "start_index": 492,
+              "end_index": 492,
+              "nodes": []
+            },
+            {
+              "title": "10.2.228 C3502 Motor encoder not available",
+              "start_index": 492,
+              "end_index": 492,
+              "nodes": []
+            },
+            {
+              "title": "10.2.229 C3503 Optional encoder not available",
+              "start_index": 493,
+              "end_index": 493,
+              "nodes": []
+            },
+            {
+              "title": "10.2.230 C3504 Measuring encoder not available",
+              "start_index": 493,
+              "end_index": 493,
+              "nodes": []
+            },
+            {
+              "title": "10.2.231 C3505 No encoder selected",
+              "start_index": 494,
+              "end_index": 494,
+              "nodes": []
+            },
+            {
+              "title": "10.2.232 C3506 Correction value table cannot be stored",
+              "start_index": 494,
+              "end_index": 494,
+              "nodes": []
+            },
+            {
+              "title": "10.2.233 C3601 Motor not or not correctly connected",
+              "start_index": 495,
+              "end_index": 495,
+              "nodes": []
+            },
+            {
+              "title": "10.2.234 C3602 Determined values invalid",
+              "start_index": 495,
+              "end_index": 495,
+              "nodes": []
+            },
+            {
+              "title": "10.2.235 C3603 Device current limit too low",
+              "start_index": 496,
+              "end_index": 496,
+              "nodes": []
+            },
+            {
+              "title": "10.2.236 C3604 Error when writing parameters (->S-0-0423)",
+              "start_index": 496,
+              "end_index": 496,
+              "nodes": []
+            },
+            {
+              "title": "10.2.237 C3605 Motor turning",
+              "start_index": 497,
+              "end_index": 497,
+              "nodes": []
+            },
+            {
+              "title": "10.2.238 C3606 Type of construction of motor not allowed",
+              "start_index": 497,
+              "end_index": 497,
+              "nodes": []
+            },
+            {
+              "title": "10.2.239 C3607 Motor revolution/motion impeded",
+              "start_index": 498,
+              "end_index": 498,
+              "nodes": []
+            },
+            {
+              "title": "10.2.240 C3608 Incorrect motor phases or rotational direction of encoder",
+              "start_index": 498,
+              "end_index": 498,
+              "nodes": []
+            },
+            {
+              "title": "10.2.241 C3609 Incorrect number of pole pairs or number of encoder lines",
+              "start_index": 499,
+              "end_index": 499,
+              "nodes": []
+            },
+            {
+              "title": "10.2.242 C3610 No encoder: Validation check impossible",
+              "start_index": 499,
+              "end_index": 499,
+              "nodes": []
+            },
+            {
+              "title": "10.2.243 C3611 Test velocity not reached",
+              "start_index": 500,
+              "end_index": 500,
+              "nodes": []
+            },
+            {
+              "title": "10.2.244 C3701 Error when manually unlocking the safety door",
+              "start_index": 500,
+              "end_index": 500,
+              "nodes": []
+            },
+            {
+              "title": "10.2.245 C3901 Resurfacing of holding brake only possible with drive enable",
+              "start_index": 501,
+              "end_index": 501,
+              "nodes": []
+            },
+            {
+              "title": "10.2.246 C3902 Error during resurfacing of holding brake",
+              "start_index": 501,
+              "end_index": 501,
+              "nodes": []
+            },
+            {
+              "title": "10.2.247 C3903 Command execution impossible",
+              "start_index": 502,
+              "end_index": 502,
+              "nodes": []
+            },
+            {
+              "title": "10.2.248 C4001 Error during safe homing procedure",
+              "start_index": 502,
+              "end_index": 502,
+              "nodes": []
+            },
+            {
+              "title": "10.2.249 C4002 Incorrect distance of dedicated point channel 1-2",
+              "start_index": 503,
+              "end_index": 503,
+              "nodes": []
+            },
+            {
+              "title": "10.2.250 C4101 Switching only possible without AF",
+              "start_index": 504,
+              "end_index": 504,
+              "nodes": []
+            },
+            {
+              "title": "10.2.251 C4102 Switching only possible in parameter mode",
+              "start_index": 504,
+              "end_index": 504,
+              "nodes": []
+            },
+            {
+              "title": "10.2.252 C4103 Preselect parameter set forbidden value",
+              "start_index": 505,
+              "end_index": 505,
+              "nodes": []
+            },
+            {
+              "title": "10.2.253 C4104 Error during parameter set switching (->S-0-0423)",
+              "start_index": 505,
+              "end_index": 505,
+              "nodes": []
+            },
+            {
+              "title": "10.2.254 C4201 Oscillation requires drive enable",
+              "start_index": 505,
+              "end_index": 505,
+              "nodes": []
+            },
+            {
+              "title": "10.2.255 C4202 Oscillation command speed cannot be reached",
+              "start_index": 506,
+              "end_index": 506,
+              "nodes": []
+            },
+            {
+              "title": "10.2.256 C4302 Distance home switch - reference mark erroneous",
+              "start_index": 506,
+              "end_index": 506,
+              "nodes": []
+            },
+            {
+              "title": "10.2.257 C4304 Homing impossible with absolute encoder",
+              "start_index": 507,
+              "end_index": 507,
+              "nodes": []
+            },
+            {
+              "title": "10.2.258 C4306 Reference mark not detected",
+              "start_index": 507,
+              "end_index": 507,
+              "nodes": []
+            },
+            {
+              "title": "10.2.259 C4307 Reference cam input not assigned",
+              "start_index": 508,
+              "end_index": 508,
+              "nodes": []
+            },
+            {
+              "title": "10.2.260 C4308 Pos. stop a. HW lim. switch not allowed f. modulo axes",
+              "start_index": 508,
+              "end_index": 508,
+              "nodes": []
+            },
+            {
+              "title": "10.2.261 C4601 Error when writing parameters (->S-0-0423)",
+              "start_index": 508,
+              "end_index": 508,
+              "nodes": []
+            },
+            {
+              "title": "10.2.262 C4701 Drive active, activation of easy startup impossible",
+              "start_index": 509,
+              "end_index": 509,
+              "nodes": []
+            },
+            {
+              "title": "10.2.263 C4801 Cogging torque compensation: Measuring vel. too high",
+              "start_index": 509,
+              "end_index": 509,
+              "nodes": []
+            },
+            {
+              "title": "10.2.264 C4802 Cogging torque compensation: Measuring vel. too low",
+              "start_index": 510,
+              "end_index": 510,
+              "nodes": []
+            },
+            {
+              "title": "10.2.265 C4803 Cogging torque compensation: Inadmissible acceleration",
+              "start_index": 510,
+              "end_index": 510,
+              "nodes": []
+            },
+            {
+              "title": "10.2.266 C4804 Cogging torque comp.: Err. when storing corr. val table",
+              "start_index": 511,
+              "end_index": 511,
+              "nodes": []
+            },
+            {
+              "title": "10.2.267 C4805 Cogging torque comp.: Motor measuring system not homed",
+              "start_index": 511,
+              "end_index": 511,
+              "nodes": []
+            },
+            {
+              "title": "10.2.268 C4901 PLC command error no. 1",
+              "start_index": 512,
+              "end_index": 512,
+              "nodes": []
+            },
+            {
+              "title": "10.2.269 C4902 PLC command error no. 2",
+              "start_index": 512,
+              "end_index": 512,
+              "nodes": []
+            },
+            {
+              "title": "10.2.270 C4903 PLC command error no. 3",
+              "start_index": 512,
+              "end_index": 512,
+              "nodes": []
+            },
+            {
+              "title": "10.2.271 C4904 PLC command error no. 4",
+              "start_index": 513,
+              "end_index": 513,
+              "nodes": []
+            },
+            {
+              "title": "10.2.272 C4910 PLC command timeout",
+              "start_index": 513,
+              "end_index": 513,
+              "nodes": []
+            },
+            {
+              "title": "10.2.273 C5301 SERCOS III: Delay measurement failed",
+              "start_index": 514,
+              "end_index": 514,
+              "nodes": []
+            },
+            {
+              "title": "10.2.274 C5401 PLC program not ready for retain data backup",
+              "start_index": 514,
+              "end_index": 514,
+              "nodes": []
+            },
+            {
+              "title": "10.2.275 C5402 Error when writing data to the MMC",
+              "start_index": 515,
+              "end_index": 515,
+              "nodes": []
+            },
+            {
+              "title": "10.2.276 C5501 PLC program not ready for loading retain data",
+              "start_index": 515,
+              "end_index": 515,
+              "nodes": []
+            },
+            {
+              "title": "10.2.277 C5502 MMC not available or not OK",
+              "start_index": 516,
+              "end_index": 516,
+              "nodes": []
+            },
+            {
+              "title": "10.2.278 C5503 PLC retain data do not match PLC program",
+              "start_index": 516,
+              "end_index": 516,
+              "nodes": []
+            },
+            {
+              "title": "10.2.279 C5504 Unknown format in PLC retain file",
+              "start_index": 517,
+              "end_index": 517,
+              "nodes": []
+            },
+            {
+              "title": "10.2.280 C5505 Invalid PLC retain data",
+              "start_index": 517,
+              "end_index": 517,
+              "nodes": []
+            },
+            {
+              "title": "10.2.281 C5601 Command requires drive enable",
+              "start_index": 518,
+              "end_index": 518,
+              "nodes": []
+            },
+            {
+              "title": "10.2.282 C5602 Axis blocked",
+              "start_index": 518,
+              "end_index": 518,
+              "nodes": []
+            },
+            {
+              "title": "10.2.283 C5603 Timeout: Axis in motion",
+              "start_index": 518,
+              "end_index": 518,
+              "nodes": []
+            },
+            {
+              "title": "10.2.284 C5801 Command Apply redundant holding brake not possible",
+              "start_index": 519,
+              "end_index": 519,
+              "nodes": []
+            },
+            {
+              "title": "10.2.285 C5901 Comm. Resurfacing of red. holding brake only possible AF",
+              "start_index": 519,
+              "end_index": 519,
+              "nodes": []
+            },
+            {
+              "title": "10.2.286 C5902 Error when resurfacing redundant holding brake",
+              "start_index": 520,
+              "end_index": 520,
+              "nodes": []
+            },
+            {
+              "title": "10.2.287 C5903 Command execution impossible",
+              "start_index": 520,
+              "end_index": 520,
+              "nodes": []
+            },
+            {
+              "title": "10.2.288 C6001 Measuring system unavailable",
+              "start_index": 521,
+              "end_index": 521,
+              "nodes": []
+            },
+            {
+              "title": "10.2.289 C6002 Absolute evaluation of measuring system impossible",
+              "start_index": 521,
+              "end_index": 521,
+              "nodes": []
+            },
+            {
+              "title": "10.2.290 C6003 Absolute encoder offset cannot be saved",
+              "start_index": 522,
+              "end_index": 522,
+              "nodes": []
+            },
+            {
+              "title": "10.2.291 C6004 Command cannot be executed under drive enable",
+              "start_index": 522,
+              "end_index": 522,
+              "nodes": []
+            },
+            {
+              "title": "10.2.292 C6101 Incorrect IP settings",
+              "start_index": 522,
+              "end_index": 522,
+              "nodes": []
+            },
+            {
+              "title": "10.2.293 C6201 Command execution impossible",
+              "start_index": 523,
+              "end_index": 523,
+              "nodes": []
+            },
+            {
+              "title": "10.2.294 C6401 reboot command impossible",
+              "start_index": 524,
+              "end_index": 524,
+              "nodes": []
+            },
+            {
+              "title": "10.2.295 C6501 Error when writing backup data (backup memory)",
+              "start_index": 524,
+              "end_index": 524,
+              "nodes": []
+            },
+            {
+              "title": "10.2.296 C6502 Error when reading backup data (device)",
+              "start_index": 525,
+              "end_index": 525,
+              "nodes": []
+            },
+            {
+              "title": "10.2.297 C6503 Error when checking backup data (comparison)",
+              "start_index": 526,
+              "end_index": 526,
+              "nodes": []
+            },
+            {
+              "title": "10.2.298 C6601 Error when reading backup data (backup memory)",
+              "start_index": 526,
+              "end_index": 526,
+              "nodes": []
+            },
+            {
+              "title": "10.2.299 C6602 Error when writing backup data (device)",
+              "start_index": 527,
+              "end_index": 527,
+              "nodes": []
+            },
+            {
+              "title": "10.2.300 C6603 Error when writing comparative data (backup memory)",
+              "start_index": 528,
+              "end_index": 528,
+              "nodes": []
+            },
+            {
+              "title": "10.2.301 C6604 Error when reading comparative data (device)",
+              "start_index": 529,
+              "end_index": 529,
+              "nodes": []
+            },
+            {
+              "title": "10.2.302 C6605 Warning, restoration incomplete (device)",
+              "start_index": 529,
+              "end_index": 529,
+              "nodes": []
+            },
+            {
+              "title": "10.2.303 C7001 CCD: Impossible to adjust slave addresses",
+              "start_index": 530,
+              "end_index": 530,
+              "nodes": []
+            },
+            {
+              "title": "10.2.304 C7101 CCD: Impossible to close ring",
+              "start_index": 531,
+              "end_index": 531,
+              "nodes": []
+            },
+            {
+              "title": "10.2.305 C7201 CCD: Impossible to apply I/O configuration",
+              "start_index": 531,
+              "end_index": 531,
+              "nodes": []
+            },
+            {
+              "title": "10.2.306 C7401 CCD: Impossible to switch to phase 2",
+              "start_index": 532,
+              "end_index": 532,
+              "nodes": []
+            },
+            {
+              "title": "10.2.307 C7501 CCD: Impossible to switch to phase 4",
+              "start_index": 532,
+              "end_index": 532,
+              "nodes": []
+            },
+            {
+              "title": "10.2.308 C7601 Memory access impossible",
+              "start_index": 533,
+              "end_index": 533,
+              "nodes": []
+            },
+            {
+              "title": "10.2.309 C7602 Slave access impossible",
+              "start_index": 533,
+              "end_index": 534,
+              "nodes": []
+            }
+          ]
+        },
+        {
+          "title": "11.1 Displays C0254 to C0265",
+          "start_index": 535,
+          "end_index": 536,
+          "nodes": []
+        },
+        {
+          "title": "11.2 Displays C0723 to C2109",
+          "start_index": 537,
+          "end_index": 537,
+          "nodes": []
+        },
+        {
+          "title": "11.3 Displays C4001, C4002 and C6201",
+          "start_index": 538,
+          "end_index": 538,
+          "nodes": []
+        },
+        {
+          "title": "11.4 Displays Exxx, E3107 and E3115",
+          "start_index": 539,
+          "end_index": 539,
+          "nodes": []
+        },
+        {
+          "title": "11.5 Displays F3112 to F3135",
+          "start_index": 539,
+          "end_index": 543,
+          "nodes": []
+        },
+        {
+          "title": "11.6 Display F3140",
+          "start_index": 544,
+          "end_index": 546,
+          "nodes": []
+        },
+        {
+          "title": "11.7 Display F3141 and F3142",
+          "start_index": 547,
+          "end_index": 547,
+          "nodes": []
+        },
+        {
+          "title": "11.8 Display F3144 to F3152",
+          "start_index": 548,
+          "end_index": 550,
+          "nodes": []
+        },
+        {
+          "title": "11.9 Display F7010 to F7022",
+          "start_index": 551,
+          "end_index": 551,
+          "nodes": []
+        },
+        {
+          "title": "11.10 Display F7030 to F7031",
+          "start_index": 552,
+          "end_index": 552,
+          "nodes": []
+        },
+        {
+          "title": "11.11 Display F7040 to F7043",
+          "start_index": 553,
+          "end_index": 553,
+          "nodes": []
+        },
+        {
+          "title": "11.12 Display F7050 to F7051",
+          "start_index": 554,
+          "end_index": 555,
+          "nodes": []
+        },
+        {
+          "title": "11.13 Display F8027 to F8135",
+          "start_index": 556,
+          "end_index": 556,
+          "nodes": []
+        },
+        {
+          "title": "11.14 Display F8201",
+          "start_index": 557,
+          "end_index": 558,
+          "nodes": []
+        },
+        {
+          "title": "12.1 Displays C0254 to C0265",
+          "start_index": 559,
+          "end_index": 560,
+          "nodes": []
+        },
+        {
+          "title": "12.2 Displays C0723 to C2109",
+          "start_index": 561,
+          "end_index": 562,
+          "nodes": []
+        },
+        {
+          "title": "12.3 Displays C4001, C4002 and C6201",
+          "start_index": 563,
+          "end_index": 563,
+          "nodes": []
+        },
+        {
+          "title": "12.4 Displays Exxx, E3107 and E3115",
+          "start_index": 563,
+          "end_index": 563,
+          "nodes": []
+        },
+        {
+          "title": "12.5 Displays F3112 to F3135",
+          "start_index": 564,
+          "end_index": 569,
+          "nodes": []
+        },
+        {
+          "title": "12.6 Display F3140",
+          "start_index": 570,
+          "end_index": 572,
+          "nodes": []
+        },
+        {
+          "title": "12.7 Display F3141 and F3142",
+          "start_index": 573,
+          "end_index": 573,
+          "nodes": []
+        },
+        {
+          "title": "12.8 Display F3144 to F3152",
+          "start_index": 574,
+          "end_index": 575,
+          "nodes": []
+        },
+        {
+          "title": "12.9 Display F7010 to F7022",
+          "start_index": 576,
+          "end_index": 576,
+          "nodes": []
+        },
+        {
+          "title": "12.10 Displays F7030 to F7031",
+          "start_index": 577,
+          "end_index": 578,
+          "nodes": []
+        },
+        {
+          "title": "12.11 Displays F7040 to F7043",
+          "start_index": 579,
+          "end_index": 580,
+          "nodes": []
+        },
+        {
+          "title": "12.12 Displays F7050 to F7051",
+          "start_index": 581,
+          "end_index": 582,
+          "nodes": []
+        },
+        {
+          "title": "12.13 Displays F8030 to F8135",
+          "start_index": 583,
+          "end_index": 583,
+          "nodes": []
+        },
+        {
+          "title": "12.14 Display F8201",
+          "start_index": 584,
+          "end_index": 584,
+          "nodes": []
+        }
+      ]
+    }
+  ]
+}

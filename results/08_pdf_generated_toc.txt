@@ -1,0 +1,891 @@
+Generated TOC — 888 entries:
+  L    Page  Title
+  ─── ─────  ────────────────────────────────────────────────────────────
+  L1     25  1 Introduction
+  L2     25    1.1 About This Documentation
+  L2     26    1.2 Reference Documentations
+  L3     26      1.2.1 Drive Systems, System Components
+  L3     26      1.2.2 Motors
+  L3     27      1.2.3 Cables
+  L3     27      1.2.4 Firmware
+  L1     29  2 Important Directions for Use
+  L2     29    2.1 Appropriate Use
+  L3     29      2.1.1 Introduction
+  L3     29      2.1.2 Areas of Use and Application
+  L2     30    2.2 Inappropriate Use
+  L2     31    3.1 Definitions of Terms
+  L2     32    3.2 General Information
+  L3     32      3.2.1 Using the Safety Instructions and Passing Them on to Others
+  L3     32      3.2.2 Requirements for Safe Use
+  L3     33      3.2.3 Hazards by Improper Use
+  L2     35    3.3 Instructions with Regard to Specific Dangers
+  L3     35      3.3.1 Protection Against Contact With Electrical Parts and Housings
+  L3     36      3.3.2 Protective Extra-Low Voltage as Protection Against Electric Shock
+  L3     37      3.3.3 Protection Against Dangerous Movements
+  L3     38      3.3.4 Protection Against Magnetic and Electromagnetic Fields During Operation and Mounting
+  L3     38      3.3.5 Protection Against Contact With Hot Parts
+  L3     39      3.3.6 Protection During Handling and Mounting
+  L3     39      3.3.7 Battery Safety
+  L3     40      3.3.8 Protection Against Pressurized Systems
+  L2     40    3.4 Explanation of Signal Words and the Safety Alert Symbol
+  L1     43  4 Basics on Device Diagnosis
+  L2     43    4.1 Diagnostic System
+  L3     43      4.1.1 Coded Diagnostic Messages of the Drive
+  L2     46    4.2 Status Classes, Status Displays, Control Parameters
+  L3     46      4.2.1 General Information
+  L3     46      4.2.2 Status Classes
+  L3     49      4.2.3 Fixed Status Displays
+  L3     51      4.2.4 Control Parameters
+  L2     51    4.3 Control Panels of the IndraDrive Controllers
+  L3     51      4.3.1 General Information on the Operation Options
+  L2     52    4.4 Control Panel
+  L3     52      4.4.1 Brief Description
+  L3     53      4.4.2 Functional Description
+  L2     71    4.5 Terms, Basic Principles
+  L3     71      4.5.1 Parameters
+  L3     71      4.5.2 Data Storage and Parameter Handling
+  L3     72      4.5.3 Password
+  L3     73      4.5.4 Commands
+  L3     73      4.5.5 Operation Modes
+  L3     74      4.5.6 Warnings
+  L3     74      4.5.7 Errors
+  L1     81  6 Diagnostic Messages when Booting the Devices
+  L2     81    6.1 Devices With Valid Firmware
+  L2     81    6.2 Devices Without Valid Firmware
+  L2     81    6.3 Error Messages When Booting the Devices
+  L3     81      6.3.1 PLC?
+  L3     83      6.3.6 Load Par from MMC
+  L3     84      6.3.10 IBF not correct!
+  L3     84      6.3.11 Firmware update?
+  L3     84      6.3.12 Update Error!
+  L3     84      6.3.13 XXX Upd
+  L3     85      6.3.14 ActLW Up
+  L3     85      6.3.15 E FIP nf
+  L3     85      6.3.16 E FIP CS
+  L3     85      6.3.17 E Pge Sz
+  L3     86      6.3.18 E MMC op
+  L3     86      6.3.19 E MMC cl
+  L3     86      6.3.20 E Adress
+  L3     86      6.3.21 E Length
+  L3     87      6.3.22 E ET SW
+  L3     87      6.3.23 E MMC cp
+  L3     87      6.3.24 E HW nok
+  L3     88      6.3.25 E SW-VER
+  L1     89  7 Diagnostic Status Messages
+  L2     89    7.1 A0000 Communication phase 0
+  L2     89    7.2 A0001 Communication phase 1
+  L2     90    7.3 A0002 Communication phase 2
+  L2     91    7.4 A0003 Communication phase 3
+  L2     91    7.5 A0009 Automatic baud rate detection for SERCOS interface
+  L2     92    7.6 A0010 Drive HALT
+  L2     92    7.7 A0011 Safe torque off active
+  L2     93    7.8 A0012 Control and power sections ready for operation
+  L2     93    7.9 A0013 Ready for power on
+  L2     94    7.10 A0014 Safe stop 1 (Emergency stop) active
+  L2     95    7.11 A0015 Safe stop 1 active
+  L2     95    7.12 A0016 Safe stop 2 active
+  L2     96    7.13 A0017 Special mode motion active
+  L2     97    7.14 A0018 Special mode safe motion 1 active
+  L2     99    7.16 A0020 Special mode safe motion 3 active
+  L2    101    7.17 A0021 Special mode safe motion 4 active
+  L2    102    7.18 A0050 Parameterization level 1 active
+  L2    102    7.19 A0051 Operating mode
+  L2    102    7.20 A0100 Torque control
+  L2    103    7.21 A0101 Velocity control
+  L2    103    7.22 A0102 Position mode, encoder 1
+  L2    103    7.23 A0103 Position mode, encoder 2
+  L2    104    7.24 A0104 Position mode lagless, encoder 1
+  L2    104    7.25 A0105 Position mode lagless, encoder 2
+  L2    105    7.26 A0106 Drive-internal interpolation, encoder 1
+  L2    105    7.27 A0107 Drive-internal interpolation, encoder 2
+  L2    105    7.28 A0108 Drive controlled interpolation, lagless, encoder 1
+  L2    106    7.29 A0109 Drive controlled interpolation, lagless, encoder 2
+  L2    106    7.30 A0110 Velocity synchronization, virtual master axis
+  L2    107    7.31 A0111 Velocity synchronization, real master axis
+  L2    107    7.32 A0112 Phase synchronization, encoder 1, virtual master axis
+  L2    107    7.33 A0113 Phase synchronization, encoder 2, virtual master axis
+  L2    108    7.34 A0114 Phase synchronization, encoder 1, real master axis
+  L2    108    7.35 A0115 Phase synchronization, encoder 2, real master axis
+  L2    109    7.36 A0116 Phase synchr. lagless, encoder 1, virtual master axis
+  L2    109    7.37 A0117 Phase synchr.lagless, encoder 2, virtual master axis
+  L2    109    7.38 A0118 Phase synchr. lagless, encoder 1, real master axis
+  L2    110    7.39 A0119 Phase synchr.lagless, encoder 2, real master axis
+  L2    110    7.40 A0128 Cam, encoder 1, virtual master axis
+  L2    111    7.41 A0129 Cam, encoder 2, virtual master axis
+  L2    111    7.42 A0130 Cam, encoder 1, real master axis
+  L2    111    7.43 A0131 Cam, encoder 2, real master axis
+  L2    112    7.44 A0132 Cam, lagless, encoder 1, virt. master axis
+  L2    112    7.45 A0133 Cam, lagless, encoder 2, virt. master axis
+  L2    113    7.46 A0134 Cam, lagless, encoder 1, real master axis
+  L2    113    7.47 A0135 Cam,lagless,encoder 2,real master axis
+  L2    114    7.48 A0136 MotionProfile, encoder 1, virtual master axis
+  L2    114    7.49 A0137 MotionProfile, encoder 2, virtual master axis
+  L2    115    7.50 A0138 MotionProfile, encoder 2, real master axis
+  L2    115    7.51 A0139 MotionProfile, encoder 1, real master axis
+  L2    116    7.52 A0140 MotionProfile lagless, encoder 1, virtual master axis
+  L2    116    7.53 A0141 MotionProfile lagless, encoder 2, virtual master axis
+  L2    117    7.54 A0142 MotionProfile lagless, encoder 1, real master axis
+  L2    117    7.55 A0143 MotionProfile lagless, encoder 2, real master axis
+  L2    118    7.56 A0150 Drive-controlled positioning, encoder 1
+  L2    118    7.57 A0151 Drive-controlled positioning, encoder 1, lagless
+  L2    119    7.58 A0152 Drive-controlled positioning, encoder 2
+  L2    119    7.59 A0153 Drive-controlled positioning, encoder 2, lagless
+  L2    120    7.60 A0154 Position mode drive controlled, encoder 1
+  L2    120    7.61 A0155 Position mode drive controlled, encoder 2
+  L2    121    7.62 A0156 Position mode lagless, encoder 1 drive controlled
+  L2    121    7.63 A0157 Position mode lagless, encoder 2 drive controlled
+  L2    122    7.64 A0160 Position mode drive controlled
+  L2    122    7.65 A0161 Drive-controlled positioning
+  L2    123    7.66 A0162 Positioning block mode
+  L2    123    7.67 A0163 Position synchronization
+  L2    124    7.68 A0164 Velocity synchronization
+  L2    124    7.69 A0206 Positioning block mode, encoder 1
+  L2    124    7.70 A0207 Positioning block mode lagless, encoder 1
+  L2    125    7.71 A0210 Positioning block mode, encoder 2
+  L2    125    7.72 A0211 Positioning block mode lagless, encoder 2
+  L2    125    7.73 A0403 Quick stop with probe detection is active
+  L2    126    7.74 A0500 Supply module in voltage control
+  L2    126    7.75 A0502 Supply module in operation
+  L2    126    7.76 A0503 DC bus charging active
+  L2    127    7.77 A0520 DC bus quick discharge active
+  L2    127    7.78 A0800 Unknown operating mode
+  L2    128    7.79 A4000 Automatic drive check and adjustment
+  L2    128    7.80 A4001 Drive deceleration to standstill
+  L2    129    7.81 A4002 Drive in automatic mode
+  L2    129    7.82 A4003 Setting-up mode is active
+  L1    131  8 Error Messages
+  L2    131    8.1 Fatal System Errors (F9xxx and E-0000)
+  L3    131      8.1.1 Behavior in the Case of Fatal System Errors
+  L3    131      8.1.2 E0000 E-0000 Processor exception error
+  L3    132      8.1.3 F9001 Error internal function call
+  L3    133      8.1.4 F9002 Error internal RTOS function call
+  L3    133      8.1.5 F9003 Watchdog
+  L3    133      8.1.6 F9004 Hardware trap
+  L2    133    8.2 Fatal Errors (F8xxx)
+  L3    133      8.2.1 Behavior in Case of Fatal Errors (F8xxx)
+  L3    135      8.2.3 F8010 Autom. commutation: Max. motion range when moving back
+  L3    136      8.2.4 F8011 Commutation offset could not be determined
+  L3    137      8.2.5 F8012 Autom. commutation: Max. motion range
+  L3    137      8.2.6 F8013 Automatic commutation: Current too low
+  L3    138      8.2.7 F8014 Automatic commutation: Overcurrent
+  L3    139      8.2.8 F8015 Automatic commutation: Timeout
+  L3    139      8.2.9 F8016 Automatic commutation: Iteration without result
+  L3    140      8.2.10 F8017 Automatic commutation: Incorrect commutation adjustment
+  L3    141      8.2.11 F8018 Device overtemperature shutdown
+  L3    142      8.2.12 F8022 Enc. 1: Enc. signals incorr. (can be cleared in ph. 2)
+  L3    143      8.2.13 F8023 Error mechanical link of encoder or motor connection
+  L3    143      8.2.14 F8025 Overvoltage in power section
+  L3    144      8.2.15 F8027 Safe torque off while drive enabled
+  L3    145      8.2.16 F8028 Overcurrent in power section
+  L3    145      8.2.17 F8030 Safe stop 1 while drive enabled
+  L3    146      8.2.18 F8042 Encoder 2 error: Signal amplitude incorrect
+  L3    147      8.2.19 F8057 Device overload shutdown
+  L3    147      8.2.20 F8060 Overcurrent in power section
+  L3    148      8.2.21 F8064 Interruption of motor phase
+  L3    149      8.2.22 F8067 Synchronization PWM-Timer wrong
+  L3    149      8.2.23 F8069 +/-15Volt DC error
+  L3    150      8.2.24 F8070 +24Volt DC error
+  L3    150      8.2.25 F8076 Error in error angle loop
+  L3    151      8.2.26 F8078 Speed loop error
+  L3    152      8.2.27 F8079 Velocity limit value exceeded
+  L3    152      8.2.28 F8091 Power section defective
+  L3    153      8.2.29 F8100 Error when initializing the parameter handling
+  L3    154      8.2.30 F8102 Error when initializing power section
+  L3    154      8.2.31 F8118 Invalid power section/firmware combination
+  L3    155      8.2.32 F8120 Invalid control section/firmware combination
+  L3    155      8.2.33 F8122 Control section defective
+  L3    155      8.2.34 F8129 Incorrect optional module firmware
+  L3    156      8.2.35 F8130 Firmware of option 2 of safety technology defective
+  L3    156      8.2.36 F8133 Error when checking interrupting circuits
+  L3    157      8.2.37 F8134 SBS:Fatal error
+  L3    158      8.2.38 F8135 SMD: Velocity exceeded
+  L3    158      8.2.39 F8140 Fatal CCD error
+  L3    158      8.2.40 F8201 Safety technology basic initialization incorrect
+  L3    160      8.2.42 F8813 Connection error mains choke
+  L3    161      8.2.43 F8830 Power section error
+  L3    161      8.2.44 F8838 Overcurrent external braking resistor
+  L2    162    8.3 Safety Technology Errors (F7xxx)
+  L3    162      8.3.1 Behavior in Case of Safety Technology Errors
+  L3    163      8.3.2 F7010 Safely-limited increment exceeded
+  L3    164      8.3.3 F7011 Safely-monitored position, exceeded in pos. direction
+  L3    164      8.3.4 F7012 Safely-monitored position, exceeded in neg. direction
+  L3    165      8.3.5 F7013 Safely-limited speed exceeded
+  L3    165      8.3.6 F7014 Timeout safely-monitored transient oscillation
+  L3    166      8.3.7 F7020 Safe maximum speed exceeded
+  L3    167      8.3.8 F7021 Safely-limited position exceeded
+  L3    167      8.3.9 F7030 Position window Safe stop 2 exceeded
+  L3    168      8.3.10 F7031 Incorrect direction of motion
+  L3    168      8.3.11 F7040 Validation error parameterized - effective threshold
+  L3    169      8.3.12 F7041 Actual position value validation error
+  L3    170      8.3.13 F7042 Validation error of safe operation mode
+  L3    170      8.3.14 F7043 Error of output stage interlock
+  L3    171      8.3.15 F7050 Time for stopping process exceeded
+  L3    171      8.3.16 F7051 Safely-monitored deceleration exceeded
+  L2    172    8.4 Errors of Category F6xxx
+  L3    173      8.4.2 F6006 Incorrect initialization of effective master axis position
+  L3    174      8.4.3 F6010 PLC runtime error
+  L3    175      8.4.4 F6024 Maximum braking time exceeded
+  L3    176      8.4.5 F6028 Position limit value exceeded (overflow)
+  L3    178      8.4.7 F6030 Negative position limit exceeded
+  L3    178      8.4.8 F6034 Emergency-Stop activated
+  L3    179      8.4.9 F6042 Both travel range limit switches activated
+  L3    180      8.4.10 F6043 Positive travel range limit switch activated
+  L3    181      8.4.11 F6044 Negative travel range limit switch activated
+  L3    181      8.4.12 F6140 CCD slave error (emergency halt)
+  L2    182    8.5 Interface Errors (F4xxx)
+  L3    182      8.5.1 Behavior in Case of Interface Errors
+  L3    182      8.5.2 F4001 Sync telegram failure
+  L3    183      8.5.3 F4002 RTD telegram failure
+  L3    185      8.5.4 F4003 Invalid communication phase shutdown
+  L3    185      8.5.5 F4004 Error during phase progression
+  L3    185      8.5.6 F4005 Error during phase regression
+  L3    186      8.5.7 F4006 Phase switching without ready signal
+  L3    186      8.5.8 F4009 Bus failure
+  L3    188      8.5.9 F4011 Communication watchdog: Overload of cyclic communication
+  L3    189      8.5.10 F4012 Incorrect I/O length
+  L3    189      8.5.11 F4016 PLC double real-time channel failure
+  L3    190      8.5.12 F4017 S-III: Incorrect sequence during phase switch
+  L3    190      8.5.13 F4034 Emergency-Stop activated
+  L3    191      8.5.14 F4140 CCD communication error
+  L2    192    8.6 Non-Fatal Safety Technology Errors (F3xxx)
+  L3    192      8.6.1 Behavior in Case of Non-Fatal Safety Technology Errors
+  L3    192      8.6.2 F3111 Refer. missing when selecting safety related end pos.
+  L3    193      8.6.3 F3112 Safe reference missing
+  L3    195      8.6.4 F3115 Brake check time interval exceeded
+  L3    196      8.6.5 F3116 Nominal load torque of holding system exceeded
+  L3    197      8.6.6 F3117 Actual position values validation error
+  L3    198      8.6.7 F3122 SBS: System error
+  L3    198      8.6.8 F3123 SBS: Brake check missing
+  L3    199      8.6.9 F3130 Error when checking input signals
+  L3    200      8.6.10 F3131 Error when checking acknowledgment signal
+  L3    201      8.6.11 F3132 Error when checking diagnostic output signal
+  L3    202      8.6.12 F3133 Error when checking interrupting circuits
+  L3    203      8.6.13 F3134 Dynamization time interval incorrect
+  L3    205      8.6.14 F3135 Dynamization pulse width incorrect
+  L3    207      8.6.15 F3140 Safety parameters validation error
+  L3    208      8.6.16 F3141 Selection validation error
+  L3    208      8.6.17 F3142 Activation time of enabling control exceeded
+  L3    210      8.6.18 F3143 Safety command for clearing errors incorrect
+  L3    211      8.6.19 F3144 Incorrect safety configuration
+  L3    212      8.6.20 F3145 Error when unlocking the safety door
+  L3    213      8.6.21 F3146 System error channel 2
+  L3    214      8.6.22 F3147 System error channel 1
+  L3    215      8.6.23 F3150 Safety command for system start incorrect
+  L3    216      8.6.24 F3151 Safety command for system halt incorrect
+  L3    216      8.6.25 F3152 Incorrect backup of safety technology data
+  L2    218    8.7 Non-Fatal Errors (F2xxx)
+  L3    218      8.7.1 Behavior in the Case of Non-Fatal Errors
+  L3    218      8.7.2 F2002 Assignment of encoder for synchronization is not allowed
+  L3    219      8.7.3 F2003 Motion step skipped
+  L3    220      8.7.4 F2004 Error in MotionProfile
+  L3    222      8.7.6 F2006 MMC was removed
+  L3    222      8.7.7 F2007 Switching to non-initialized operation mode
+  L3    223      8.7.8 F2008 RL The motor type has changed.
+  L3    225      8.7.10 F2010 Error when initializing digital I/O (-> S-0-0423)
+  L3    226      8.7.11 F2011 PLC - Error no. 1
+  L3    227      8.7.12 F2012 PLC - Error no. 2
+  L3    227      8.7.13 F2013 PLC - Error no. 3
+  L3    227      8.7.14 F2014 PLC - Error no. 4
+  L3    228      8.7.15 F2015 PLC - Error no. 5
+  L3    228      8.7.16 F2016 PLC - Error no. 6
+  L3    229      8.7.17 F2017 PLC - Error no. 7
+  L3    229      8.7.18 F2018 Device overtemperature shutdown
+  L3    230      8.7.19 F2019 Motor overtemperature shutdown
+  L3    231      8.7.20 F2021 Motor temperature monitor defective
+  L3    232      8.7.21 F2022 Device temperature monitor defective
+  L3    232      8.7.22 F2025 Drive not ready for control
+  L3    233      8.7.23 F2026 Undervoltage in power section
+  L3    233      8.7.24 F2027 Excessive oscillation in DC bus
+  L3    234      8.7.25 F2028 Excessive deviation
+  L3    234      8.7.26 F2031 Encoder 1 error: Signal amplitude incorrect
+  L3    235      8.7.27 F2032 Validation error during commutation fine adjustment
+  L3    236      8.7.28 F2033 External power supply X10 error
+  L3    236      8.7.29 F2036 Excessive position feedback difference
+  L3    237      8.7.30 F2037 Excessive position command difference
+  L3    238      8.7.31 F2039 Maximum acceleration exceeded
+  L3    238      8.7.32 F2040 Device overtemperature 2 shutdown
+  L3    239      8.7.33 F2042 Encoder 2: Encoder signals incorrect
+  L3    240      8.7.34 F2043 Measuring encoder: Encoder signals incorrect
+  L3    241      8.7.35 F2044 External power supply X15 error
+  L3    241      8.7.36 F2048 Low battery voltage
+  L3    242      8.7.37 F2050 Overflow of target position preset memory
+  L3    243      8.7.38 F2051 No sequential block in target position preset memory
+  L3    243      8.7.39 F2053 Incr. encoder emulator: Pulse frequency too high
+  L3    244      8.7.40 F2054 Incr. encoder emulator: Hardware error
+  L3    245      8.7.41 F2055 External power supply dig.I/O error
+  L3    245      8.7.42 F2057 Target position out of travel range
+  L3    246      8.7.43 F2058 Internal overflow by positioning input
+  L3    247      8.7.44 F2059 Incorrect command value direction when positioning
+  L3    248      8.7.45 F2063 Internal overflow master axis generator
+  L3    248      8.7.46 F2064 Incorrect cmd value direction master axis generator
+  L3    249      8.7.47 F2067 Synchronization to master communication incorrect
+  L3    249      8.7.48 F2068 Brake error
+  L3    250      8.7.49 F2069 Error when releasing the motor holding brake
+  L3    251      8.7.50 F2074 Actual pos.value 1 outside absolute encoder window
+  L3    251      8.7.51 F2075 Actual pos.value 2 outside absolute encoder window
+  L3    252      8.7.52 F2076 Actual pos. value 3 outside absolute encoder window
+  L3    253      8.7.53 F2077 Current measurement trim wrong
+  L3    254      8.7.54 F2086 Error supply module
+  L3    254      8.7.55 F2087 Module group communication error
+  L3    255      8.7.56 F2100 Incorrect access to command value memory
+  L3    255      8.7.57 F2101 It was impossible to address MMC
+  L3    256      8.7.58 F2102 It was impossible to address I2C memory
+  L3    256      8.7.59 F2103 It was impossible to address EnDat memory
+  L3    257      8.7.60 F2104 Commutation offset invalid
+  L3    257      8.7.61 F2105 It was impossible to address Hiperface memory
+  L3    258      8.7.62 F2110 Error in non-cyclical data communic. of power section
+  L3    258      8.7.63 F2120 MMC: Defective or missing, replace
+  L3    259      8.7.64 F2121 MMC: Incorrect data or file, create correctly
+  L3    259      8.7.65 F2122 MMC: Incorrect IBF file, correct it
+  L3    260      8.7.66 F2123 Retain data backup impossible
+  L3    261      8.7.67 F2124 MMC: Saving too slowly, replace
+  L3    261      8.7.68 F2130 Error comfort control panel
+  L3    262      8.7.69 F2140 CCD slave error
+  L3    262      8.7.70 F2150 MLD motion function block error
+  L3    263      8.7.71 F2174 Loss of motor encoder reference
+  L3    263      8.7.72 F2175 Loss of optional encoder reference
+  L3    264      8.7.73 F2176 Loss of measuring encoder reference
+  L3    265      8.7.74 F2177 Modulo limitation error of motor encoder
+  L3    265      8.7.75 F2178 Modulo limitation error of optional encoder
+  L3    266      8.7.76 F2179 Modulo limitation error of measuring encoder
+  L3    266      8.7.77 F2190 Incorrect Ethernet configuration
+  L3    268      8.7.79 F2270 Analog input 1 or 2, wire break
+  L3    269      8.7.80 F2802 PLL is not synchronized
+  L3    269      8.7.81 F2814 Undervoltage in mains
+  L3    269      8.7.82 F2815 Overvoltage in mains
+  L3    270      8.7.83 F2816 Softstart fault power supply unit
+  L3    270      8.7.84 F2817 Overvoltage in power section
+  L3    271      8.7.85 F2818 Phase failure
+  L3    272      8.7.86 F2819 Mains failure
+  L3    272      8.7.87 F2820 Braking resistor overload
+  L3    273      8.7.88 F2821 Error in control of braking resistor
+  L3    274      8.7.89 F2825 Switch-on threshold braking resistor too low
+  L3    274      8.7.90 F2833 Ground fault in motor line
+  L3    275      8.7.91 F2834 Contactor control error
+  L3    275      8.7.92 F2835 Mains contactor wiring error
+  L3    276      8.7.93 F2836 DC bus balancing monitor error
+  L3    276      8.7.94 F2837 Contactor monitoring error
+  L3    276      8.7.95 F2840 Error supply shutdown
+  L3    277      8.7.96 F2860 Overcurrent in mains-side power section
+  L3    278      8.7.97 F2890 Invalid device code
+  L3    278      8.7.98 F2891 Incorrect interrupt timing
+  L3    278      8.7.99 F2892 Hardware variant not supported
+  L2    278    8.8 SERCOS Service Channel Error Codes/Error Messages of Serial Communication
+  L3    282      9.1.3 E8026 Undervoltage in power section
+  L3    283      9.1.4 E8027 Safe torque off while drive enabled
+  L3    283      9.1.5 E8028 Overcurrent in power section
+  L3    284      9.1.6 E8029 Positive position limit exceeded
+  L3    285      9.1.7 E8030 Negative position limit exceeded
+  L3    286      9.1.8 E8034 Emergency-Stop activated
+  L3    286      9.1.9 E8040 Torque/force actual value limit active
+  L3    287      9.1.10 E8041 Current limit active
+  L3    287      9.1.11 E8042 Both travel range limit switches activated
+  L3    288      9.1.12 E8043 Positive travel range limit switch activated
+  L3    289      9.1.13 E8044 Negative travel range limit switch activated
+  L3    289      9.1.14 E8055 Motor overload, current limit active
+  L3    290      9.1.15 E8057 Device overload, current limit active
+  L3    291      9.1.16 E8058 Drive system not ready for operation
+  L3    291      9.1.17 E8260 Torque/force command value limit active
+  L3    292      9.1.18 E8802 PLL is not synchronized
+  L3    293      9.1.19 E8814 Undervoltage in mains
+  L3    294      9.1.20 E8815 Overvoltage in mains
+  L3    294      9.1.21 E8818 Phase failure
+  L3    295      9.1.22 E8819 Mains failure
+  L2    296    9.2 Warnings of Category E4xxx
+  L3    296      9.2.1 E4001 Double MST failure shutdown
+  L3    297      9.2.2 E4002 Double MDT failure shutdown
+  L3    298      9.2.3 E4005 No command value input via master communication
+  L3    299      9.2.4 E4006 Communication module overload
+  L3    299      9.2.5 E4007 SERCOS III: Consumer connection failed
+  L3    299      9.2.6 E4008 Invalid addressing command value data container A
+  L3    300      9.2.7 E4009 Invalid addressing actual value data container A
+  L3    300      9.2.8 E4010 Slave not scanned or address 0
+  L3    301      9.2.9 E4011 Communication watchdog: Overload of cyclic communication
+  L3    301      9.2.10 E4012 Maximum number of CCD slaves exceeded
+  L3    301      9.2.11 E4013 Incorrect CCD addressing
+  L3    302      9.2.12 E4014 Incorrect phase switch of CCD slaves
+  L3    303      9.2.13 E4016 CCD: Topology error
+  L3    303      9.2.14 E4017 CCD: Unknown I/O configuration
+  L2    304    9.3 Possible Warnings When Operating Safety Technology (E3xxx)
+  L3    304      9.3.1 Behavior in Case a Safety Technology Warning Occurs
+  L3    304      9.3.2 E3100 Error when checking input signals
+  L3    305      9.3.3 E3101 Error when checking acknowledgment signal
+  L3    306      9.3.4 E3102 Actual position values validation error
+  L3    306      9.3.5 E3103 Dynamization failed
+  L3    307      9.3.6 E3104 Safety parameters validation error
+  L3    307      9.3.7 E3105 Validation error of safe operation mode
+  L3    308      9.3.8 E3106 System error safety technology
+  L3    309      9.3.9 E3107 Safe reference missing
+  L3    309      9.3.10 E3108 Safely-monitored deceleration exceeded
+  L3    310      9.3.11 E3110 Time interval of forced dynamization exceeded
+  L3    311      9.3.12 E3115 Prewarning, end of brake check time interval
+  L3    311      9.3.13 E3116 Nominal load torque of holding system reached
+  L2    312    9.4 Non-Fatal Warnings (E2xxx)
+  L3    312      9.4.1 Behavior in Case a Non-Fatal Warning Occurs
+  L3    312      9.4.2 E2010 Position control with encoder 2 not possible
+  L3    312      9.4.3 E2011 PLC - Warning no. 1
+  L3    313      9.4.4 E2012 PLC-Warning no.2
+  L3    313      9.4.5 E2013 PLC - Warning no. 3
+  L3    313      9.4.6 E2014 PLC - Warning no. 4
+  L3    314      9.4.7 E2015 PLC - Warning no. 5
+  L3    314      9.4.8 E2016 PLC - Warning no. 6
+  L3    314      9.4.9 E2017 PLC - Warning no.7
+  L3    315      9.4.10 E2021 Motor temperature outside of measuring range
+  L3    316      9.4.11 E2026 Undervoltage in power section
+  L3    317      9.4.12 E2040 Device overtemperature 2 prewarning
+  L3    317      9.4.13 E2047 Interpolation velocity = 0
+  L3    318      9.4.14 E2048 Interpolation acceleration = 0
+  L3    319      9.4.15 E2049 Positioning velocity >= limit value
+  L3    320      9.4.16 E2050 Device overtemp.prewarning
+  L3    321      9.4.17 E2051 Motor overtemp. prewarning
+  L3    321      9.4.18 E2053 Target position out of travel range
+  L3    323      9.4.19 E2054 Not homed
+  L3    324      9.4.21 E2056 Torque limit = 0
+  L3    325      9.4.22 E2058 Selected positioning block has not been programmed
+  L3    326      9.4.23 E2059 Velocity command value limit active
+  L3    326      9.4.24 E2061 Device overload prewarning
+  L3    327      9.4.25 E2063 Velocity command value > limit value
+  L3    328      9.4.26 E2064 Target position out of num. range
+  L3    328      9.4.27 E2069 Holding brake torque too low
+  L3    329      9.4.28 E2070 Acceleration limit active
+  L3    330      9.4.29 E2074 Encoder 1: Encoder signals disturbed
+  L3    330      9.4.30 E2075 Encoder 2: Encoder signals disturbed
+  L3    331      9.4.31 E2076 Measuring encoder: Encoder signals disturbed
+  L3    332      9.4.32 E2077 Absolute encoder monitoring, motor encoder (encoder alarm)
+  L3    333      9.4.33 E2078 Absolute encoder monitoring, opt. encoder (encoder alarm)
+  L3    333      9.4.34 E2079 Absolute enc. monitoring, measuring encoder (encoder alarm)
+  L3    334      9.4.35 E2086 Prewarning supply module overload
+  L3    334      9.4.36 E2092 Internal synchronization defective
+  L3    335      9.4.37 E2100 Positioning velocity of master axis generator too high
+  L3    336      9.4.38 E2101 Acceleration of master axis generator is zero
+  L3    336      9.4.39 E2140 CCD error at node
+  L3    336      9.4.40 E2270 Analog input 1 or 2, wire break
+  L3    337      9.4.41 E2802 HW control of braking resistor
+  L3    338      9.4.42 E2810 Drive system not ready for operation
+  L3    338      9.4.43 E2814 Undervoltage in mains
+  L3    339      9.4.44 E2816 Undervoltage in power section
+  L3    339      9.4.45 E2818 Phase failure
+  L3    340      9.4.46 E2819 Mains failure
+  L3    340      9.4.47 E2820 Braking resistor overload prewarning
+  L3    341      9.4.48 E2829 Not ready for power on
+  L1    343  10 Diagnostic Command Messages
+  L2    343    10.1.1 C0100 Communication phase 3 transition check
+  L2    343    10.1.2 C0200 Exit parameterization level procedure command
+  L2    343    10.1.3 C0300 Set absolute position procedure command
+  L2    344    10.1.4 C0400 Activate parameterization level 1 procedure command
+  L2    344    10.1.5 C0500 Reset class 1 diagnostics, error reset
+  L2    344    10.1.6 C0600 Drive-controlled homing procedure command
+  L2    345    10.1.7 C0700 Load defaults proced. command (motor-spec.controller val.)
+  L2    346    10.1.8 C0720 Load defaults procedure command (safety technology)
+  L2    347    10.1.9 C0730 Load defaults procedure command (MLD)
+  L2    347    10.1.10 C0740 Command Activate field bus profile settings
+  L2    348    10.1.11 C0750 Load defaults procedure command (factory settings)
+  L2    348    10.1.12 C0800 Load basic parameters command
+  L2    349    10.1.13 C0900 Position spindle command
+  L2    349    10.1.14 C1200 Commutation offset setting command
+  L2    349    10.1.15 C1300 Positive stop drive procedure command
+  L2    350    10.1.16 C1400 Command Get marker position
+  L2    350    10.1.17 C1500 Cancel reference point procedure command
+  L2    350    10.1.18 C1600 Parking axis command
+  L2    351    10.1.19 C1700 Command measuring wheel mode
+  L2    351    10.1.20 C1800 Command Drive optimization/command value box
+  L2    351    10.1.21 C2000 Command Release motor holding brake
+  L2    352    10.1.22 C2100 Command Holding system check
+  L2    352    10.1.23 C2200 Backup working memory procedure command
+  L2    352    10.1.24 C2300 Load working memory procedure command
+  L2    353    10.1.25 C2400 Selectively backup working memory procedure command
+  L2    353    10.1.26 C2500 Copy IDN from optional memory to internal memory
+  L2    354    10.1.27 C2600 Copy IDN from internal memory to optional memory
+  L2    354    10.1.28 C2800 Analog input adjustment command
+  L2    355    10.1.29 C2900 Command Firmware update from MMC
+  L2    355    10.1.30 C3000 Synchronize and store safety technology IDN
+  L2    356    10.1.31 C3100 Recalculate actual value cycle
+  L2    356    10.1.32 C3200 Command Calculate motor data
+  L2    356    10.1.33 C3300 Set coordinate system procedure command
+  L2    357    10.1.34 C3400 Shift coordinate system procedure command
+  L2    357    10.1.35 C3500 Command Determine encoder correction values
+  L2    357    10.1.36 C3600 Command Motor data identification
+  L2    358    10.1.37 C3700 Manually unlocking the safety door
+  L2    358    10.1.38 C3800 Command Apply motor holding brake
+  L2    359    10.1.39 C3900 Command Holding brake resurfacing
+  L2    359    10.1.40 C4000 Homing procedure command channel 2
+  L2    359    10.1.41 C4100 Switch parameter set command
+  L2    359    10.1.42 C4200 Drive-controlled oscillation command
+  L2    360    10.1.43 C4300 NC-controlled homing procedure command
+  L2    360    10.1.44 C4400 Calculate displacement procedure command
+  L2    360    10.1.45 C4500 Displacement to referenced system procedure command
+  L2    361    10.1.46 C4600 Command Calculate motor control parameters
+  L2    361    10.1.47 C4700 Command Activate easy startup mode
+  L2    361    10.1.48 C4800 Command Determine cogging torque compensation table
+  L2    362    10.1.49 C4900 PLC command
+  L2    362    10.1.50 C5200 Communication phase 4 transition check
+  L2    362    10.1.51 C5300 SERCOS III: Command SYNC delay measurement
+  L2    363    10.1.52 C5400 Command Save PLC retain data on MMC
+  L2    363    10.1.53 C5500 Command Load PLC retain data from MMC
+  L2    364    10.1.54 C5600 Command subsequent optimization of commutation offset
+  L2    364    10.1.55 C5800 Command Apply redundant holding brake
+  L2    364    10.1.56 C5900 Command Resurfacing of redundant holding brake
+  L2    365    10.1.57 C6000 Set absolute position procedure command
+  L2    365    10.1.58 C6100 Command Activate IP settings
+  L2    366    10.1.59 C6200 Command Enabling SM without valid brake status
+  L2    367    10.1.60 C6400 Reboot command
+  L2    367    10.1.61 C6500 Save operating data on backup memory
+  L2    367    10.1.62 C6600 Restore operating data from backup memory
+  L2    368    10.1.63 C7000 CCD: Command adjust slave addresses
+  L2    368    10.1.64 C7100 CCD: Command Close ring
+  L2    368    10.1.65 C7200 CCD: Command Apply I/O configuration
+  L2    369    10.1.66 C7400 CCD: Switching to phase 2
+  L2    369    10.1.67 C7500 CCD: Switching to phase 4
+  L2    369    10.1.68 C7600 Command Create parameter image
+  L2    370    10.2.2 C0101 Invalid parameters (-> S-0-0021)
+  L2    370    10.2.3 C0102 Limit error in parameter (-> S-0-0021)
+  L2    371    10.2.4 C0103 Parameter conversion error (->S-0-0021)
+  L2    371    10.2.5 C0104 Config. IDN for MDT not configurable
+  L2    372    10.2.6 C0105 Maximum length for MDT exceeded
+  L2    372    10.2.7 C0106 Config. IDNs for AT not configurable
+  L2    373    10.2.8 C0107 Maximum length for AT exceeded
+  L2    373    10.2.9 C0108 Time slot parameter > Sercos cycle time
+  L2    374    10.2.10 C0109 Telegram offset unsuitable
+  L2    375    10.2.11 C0110 Length of MDT (S-0-0010) odd
+  L2    376    10.2.12 C0111 ID9 + Record length - 1 > length MDT (S-0-0010)
+  L2    376    10.2.13 C0112 TNcyc (S-0-0001) or TScyc (S-0-0002) error
+  L2    377    10.2.14 C0113 Relation TNcyc (S-0-0001) to TScyc (S-0-0002) error
+  L2    377    10.2.15 C0114 T4 >TScyc (S-0-0002)-T4min (S-0-0005)
+  L2    378    10.2.16 C0115 T2 too small
+  L2    378    10.2.17 C0116 T3 (S-0-0008) within MDT (S-0-0089 + S-0-0010)
+  L2    379    10.2.18 C0118 Order of cyclic command value configuration incorrect
+  L2    379    10.2.19 C0119 Max. travel range too large
+  L2    380    10.2.20 C0120 Error when reading encoder data => motor encoder
+  L2    380    10.2.21 C0121 Incorrect parameterization of motor encoder (hardware)
+  L2    381    10.2.22 C0122 Incorr. parameteriz. of motor enc. (mechanical system)
+  L2    381    10.2.23 C0123 Modulo value for motor encoder cannot be displayed
+  L2    382    10.2.24 C0124 Motor encoder unknown
+  L2    383    10.2.25 C0125 Error when reading encoder data => optional encoder
+  L2    383    10.2.26 C0126 Incorrect parameterization of optional enc. (hardware)
+  L2    384    10.2.27 C0127 Incorr. parameteriz. of opt. enc. (mechanical system)
+  L2    384    10.2.28 C0128 Modulo value for optional encoder cannot be displayed
+  L2    385    10.2.29 C0129 Optional encoder unknown
+  L2    385    10.2.30 C0130 Maximum travel range cannot be displayed internally
+  L2    386    10.2.31 C0131 Switching to phase 3 impossible
+  L2    386    10.2.32 C0132 Invalid settings for controller cycle times
+  L2    387    10.2.33 C0134 Invalid motor data in encoder memory (->S-0-0021)
+  L2    388    10.2.34 C0135 Type of construction of motor P-0-4014 incorrect
+  L2    388    10.2.35 C0136 Several motor encoders connected
+  L2    389    10.2.36 C0137 Error during initialization of motor data (->S-0-0021)
+  L2    389    10.2.37 C0138 Invalid control section data (->S-0-0021)
+  L2    390    10.2.39 C0140 Rotary scaling not allowed
+  L2    391    10.2.40 C0151 IDN for command value data container not allowed
+  L2    391    10.2.41 C0152 IDN for actual value data container not allowed
+  L2    392    10.2.42 C0153 Error at init.of synchr.motor with reluctance torque
+  L2    392    10.2.43 C0154 Field bus: IDN for cycl. command val. not configurable
+  L2    393    10.2.44 C0155 Field bus: Max.length for cycl. command val. exceeded
+  L2    393    10.2.45 C0156 Field bus: IDN for cycl. actual val. not configurable
+  L2    394    10.2.46 C0157 Field bus: Length for cycl. actual values exceeded
+  L2    394    10.2.47 C0158 Field bus: Tcyc (P-0-4076) incorrect
+  L2    395    10.2.48 C0159 Field bus: P-0-4077 missing for cycl. command values
+  L2    395    10.2.49 C0160 Error when reading encoder data => measuring encoder
+  L2    396    10.2.50 C0161 Incorr. parameterization of measuring enc. (hardware)
+  L2    396    10.2.51 C0162 Measuring encoder unknown
+  L2    397    10.2.53 C0164 Incorrect measuring encoder configuration
+  L2    398    10.2.54 C0170 Config. IDNs for connection not configurable
+  L2    398    10.2.55 C0171 Maximum length for connections exceeded
+  L2    399    10.2.56 C0172 Delay measurement (S-0-1024) not carried out
+  L2    399    10.2.57 C0173 Connections (number) not configurable
+  L2    399    10.2.58 C0174 Connection configuration not allowed
+  L2    400    10.2.59 C0175 Producer cycle time of a connection not correct
+  L2    400    10.2.60 C0199 Functional package selection changed. Restart
+  L2    401    10.2.61 C0201 Invalid parameters (->S-0-0423)
+  L2    401    10.2.62 C0202 Parameter limit error (->S-0-0423)
+  L2    402    10.2.63 C0203 Parameter conversion error (->S-0-0423)
+  L2    403    10.2.64 C0210 Feedback 2 required (->S-0-0423)
+  L2    403    10.2.65 C0212 Invalid control section data (->S-0-0423)
+  L2    404    10.2.66 C0218 Double signal selection master axis format converter
+  L2    404    10.2.67 C0219 Max.travel range too large
+  L2    405    10.2.68 C0220 Error when initializing position of encoder 1
+  L2    406    10.2.69 C0221 Initialization velocity encoder 1 too high
+  L2    406    10.2.70 C0223 Invalid settings for controller cycle times
+  L2    406    10.2.71 C0224 Error when initializing position of encoder 2
+  L2    407    10.2.72 C0225 Initialization velocity encoder 2 too high
+  L2    407    10.2.73 C0227 Error when initializing position of measuring encoder
+  L2    408    10.2.74 C0228 Initialization velocity measuring encoder too high
+  L2    409    10.2.75 C0229 Field bus: IDN for cycl. command val. not configurable
+  L2    409    10.2.76 C0230 Field bus: Max. length for cycl. command val. exceeded
+  L2    409    10.2.77 C0231 Field bus: IDN for cycl. actual val. not configurable
+  L2    410    10.2.78 C0232 Field bus: Length for cycl. actual values exceeded
+  L2    410    10.2.79 C0233 Field bus: Tcyc (P-0-4076) incorrect
+  L2    411    10.2.80 C0234 Field bus: P-0-4077 missing for cycl. command values
+  L2    411    10.2.81 C0238 Order of cyclic command value configuration incorrect
+  L2    412    10.2.82 C0239 IDN for command value data container not allowed
+  L2    412    10.2.83 C0240 IDN for actual value data container not allowed
+  L2    413    10.2.84 C0241 Incorrect parameterization of motion task
+  L2    413    10.2.85 C0242 Multiple configuration of a parameter (->S-0-0423)
+  L2    415    10.2.86 C0243 Brake check function not possible
+  L2    416    10.2.87 C0244 Act.modulo value cycle greater than max.travel range
+  L2    417    10.2.88 C0245 Operation mode configuration（->S-0-0423）not allowed
+  L2    418    10.2.89 C0246 Trav. range lim.switch not ass.to dig.input
+  L2    419    10.2.90 C0247 Dig.output already assigned to other axis
+  L2    419    10.2.91 C0248 Dig. input assigned differently to axes
+  L2    420    10.2.92 C0249 Dig.I/Os: Bit number too large
+  L2    420    10.2.93 C0250 Probe inputs incorrectly configured
+  L2    421    10.2.94 C0251 Error during synchronization to master communication
+  L2    421    10.2.95 C0252 Incorrect MLD initialization (write access->S-0-0423)
+  L2    422    10.2.96 C0253 Error in combination operation mode - encoder (->S-0-0423)
+  L2    422    10.2.97 C0254 Configuration error PROFIsafe
+  L2    423    10.2.98 C0255 Safety command for system init. incorrect
+  L2    423    10.2.99 C0256 Safety technology configuration error
+  L2    424    10.2.100 C0257 Error in safety technology encoder initialization
+  L2    425    10.2.101 C0258 Error in relation TNcyc (S-0-0001) to fine interpol.
+  L2    425    10.2.102 C0259 MLD configuration error (->S-0-0423)
+  L2    426    10.2.103 C0260 Incremental enc. emulator resol. cannot be displayed
+  L2    427    10.2.104 C0261 Emulator (P-0-0902) activated for both axes
+  L2    427    10.2.105 C0265 Incorrect CCD address configuration
+  L2    428    10.2.106 C0266 Incorrect CCD phase switch
+  L2    428    10.2.107 C0267 CCD timeout phase switch
+  L2    429    10.2.108 C0270 Error when reading encoder data => motor encoder
+  L2    430    10.2.109 C0271 Incorrect parameterization of motor encoder (hardware)
+  L2    430    10.2.110 C0272 Incorr. parameteriz. of motor enc. (mechanical system)
+  L2    431    10.2.111 C0273 Modulo value for motor encoder cannot be displayed
+  L2    431    10.2.112 C0274 Motor encoder unknown
+  L2    432    10.2.113 C0275 Error when reading encoder data => optional encoder
+  L2    432    10.2.114 C0276 Incorrect parameterization of optional enc. (hardware)
+  L2    433    10.2.115 C0277 Incorr. parameteriz. of opt. enc. (mechanical system)
+  L2    433    10.2.116 C0278 Modulo value for optional encoder cannot be displayed
+  L2    434    10.2.117 C0279 Optional encoder unknown
+  L2    435    10.2.118 C0280 Maximum travel range cannot be displayed internally
+  L2    435    10.2.119 C0281 Commutation via encoder-2 impossible
+  L2    436    10.2.120 C0282 Sensorless posit.of synchr. motors, invalid ctrl parameters
+  L2    436    10.2.121 C0283 Error during initialization of motor control (->S-0-0423)
+  L2    437    10.2.122 C0284 Invalid motor data in encoder memory (->S-0-0423)
+  L2    438    10.2.123 C0285 Type of construction of motor P-0-4014 incorrect
+  L2    439    10.2.124 C0286 Several motor encoders connected
+  L2    439    10.2.125 C0287 Error during initialization of motor data (->S-0-0423)
+  L2    441    10.2.126 C0288 Rotary scaling not allowed
+  L2    441    10.2.127 C0289 Error at init.of synchr.motor with reluctance torque
+  L2    442    10.2.128 C0290 Error when reading encoder data => measuring encoder
+  L2    443    10.2.129 C0291 Incorr. parameterization of measuring enc. (hardware)
+  L2    444    10.2.130 C0292 Measuring encoder unknown
+  L2    444    10.2.131 C0293 Modulo value for measuring encoder cannot be displayed
+  L2    445    10.2.132 C0294 Incorrect measuring encoder configuration
+  L2    446    10.2.134 C0299 Configuration changed. Restart
+  L2    446    10.2.135 C0301 Measuring system unavailable
+  L2    447    10.2.136 C0302 Absolute evaluation of measuring system impossible
+  L2    447    10.2.137 C0303 Absolute encoder offset cannot be saved
+  L2    448    10.2.138 C0401 Switching not allowed
+  L2    448    10.2.139 C0403 Switching to CCD phase 2 impossible
+  L2    449    10.2.140 C0501 Error clearing only in parameter mode
+  L2    449    10.2.141 C0601 Homing only possible with drive enable
+  L2    450    10.2.142 C0602 Distance home switch - reference mark erroneous
+  L2    450    10.2.143 C0603 Homing impossible with optional encoder
+  L2    451    10.2.144 C0604 Homing impossible with absolute encoder
+  L2    451    10.2.145 C0606 Reference mark not detected
+  L2    452    10.2.146 C0607 Reference cam input not assigned
+  L2    452    10.2.147 C0608 Pos.stop a.HW lim.switch not allowed f.modulo axes
+  L2    452    10.2.148 C0609 Different travel directions parameterized
+  L2    453    10.2.149 C0610 Absolute encoder offset could not be saved
+  L2    453    10.2.150 C0702 Default parameters not available
+  L2    454    10.2.151 C0703 Default parameters invalid
+  L2    454    10.2.152 C0704 Parameters not copyable
+  L2    455    10.2.153 C0706 Error when reading the controller parameters
+  L2    455    10.2.154 C0722 Parameter default value incorrect (-> S-0-0423)
+  L2    456    10.2.155 C0723 Safety command for load defaults procedure incorrect
+  L2    456    10.2.156 C0724 Timeout of safety command for load defaults procedure
+  L2    458    10.2.158 C0752 Locked with password
+  L2    458    10.2.159 C0799 An invalid index was set
+  L2    459    10.2.160 C0851 Parameter default value incorrect (-> S-0-0021)
+  L2    459    10.2.161 C0852 Locked with password
+  L2    459    10.2.162 C0902 Spindle positioning requires drive enable
+  L2    460    10.2.163 C0903 Error during initialization
+  L2    460    10.2.164 C0906 Error during search for zero pulse
+  L2    461    10.2.165 C1204 Error in offset calculation
+  L2    461    10.2.166 C1208 No adjustment with asynchronous motor
+  L2    461    10.2.167 C1209 Proceed to phase 4
+  L2    462    10.2.168 C1211 Commutation offset could not be determined.
+  L2    463    10.2.170 C1214 Command only possible with linear synchronous motor
+  L2    463    10.2.171 C1215 Command only possible in 'bb'
+  L2    464    10.2.172 C1216 Commutation determination not selected
+  L2    464    10.2.173 C1217 Setting only possible in 'Ab'
+  L2    464    10.2.174 C1218 Automatic commutation: Current too low
+  L2    465    10.2.175 C1219 Automatic commutation: Overcurrent
+  L2    466    10.2.176 C1220 Automatic commutation: Timeout
+  L2    466    10.2.177 C1221 Automatic commutation: Iteration without result
+  L2    467    10.2.178 C1222 Error when writing offset parameters
+  L2    467    10.2.179 C1223 Command execution impossible
+  L2    468    10.2.180 C1301 Class 1 diagnostics error at command start
+  L2    468    10.2.181 C1402 Faulty reference mark signal
+  L2    468    10.2.182 C1701 Measuring wheel mode not possible
+  L2    469    10.2.183 C1801 Start requires drive enable
+  L2    469    10.2.184 C1802 Motor feedback data not valid
+  L2    470    10.2.185 C1803 Inertia detection failed
+  L2    471    10.2.186 C1804 Automatic controller setting failed
+  L2    471    10.2.187 C1805 Travel range invalid
+  L2    472    10.2.188 C1806 Travel range exceeded
+  L2    473    10.2.189 C1807 Determining travel range only via travel distance
+  L2    473    10.2.190 C1808 Drive not homed
+  L2    473    10.2.191 C2001 Command not enabled
+  L2    475    10.2.194 C2104 Command execution impossible
+  L2    475    10.2.195 C2105 Load of holding system greater than test torque
+  L2    476    10.2.196 C2106 Test torque of holding system not reached
+  L2    479    10.2.197 C2107 Redundant holding brake: Torque too low
+  L2    479    10.2.198 C2108 Error when releasing the holding system
+  L2    480    10.2.199 C2109 SBS: Test torque invalid
+  L2    481    10.2.200 C2202 Error when writing data to non-volatile memory
+  L2    481    10.2.201 C2301 Error when reading non-volatile memory
+  L2    481    10.2.202 C2302 Error when converting parameters
+  L2    482    10.2.203 C2402 Error when saving parameters
+  L2    482    10.2.204 C2502 Error when accessing the MMC
+  L2    483    10.2.205 C2504 Error when writing data to internal memory
+  L2    484    10.2.206 C2602 Error when accessing the MMC
+  L2    485    10.2.207 C2604 Error when reading the internal memory
+  L2    485    10.2.208 C2801 Analog input not configured
+  L2    486    10.2.209 C2802 Oscillations of input signal outside tolerance range
+  L2    486    10.2.210 C2803 Measured values at zero point and max. value identical
+  L2    487    10.2.211 C2804 Automatic adjustment failed
+  L2    487    10.2.212 C2903 Error when accessing the MMC
+  L2    488    10.2.213 C2904 Error when accessing the flash
+  L2    488    10.2.214 C2905 Programmed firmware defective
+  L2    489    10.2.215 C3001 Synchronization and storage failed
+  L2    490    10.2.216 C3101 Act.modulo value cycle greater than max.travel range
+  L2    490    10.2.217 C3102 Drive is still in drive enable
+  L2    490    10.2.218 C3201 Incorrect input for current
+  L2    491    10.2.219 C3202 Incorrect input for voltage
+  L2    491    10.2.220 C3203 Incorrect input for frequency
+  L2    491    10.2.221 C3204 Incorrect input for speed
+  L2    492    10.2.222 C3205 Incorrect input for power factor
+  L2    492    10.2.223 C3206 Incorrect input for power
+  L2    493    10.2.224 C3207 Type plate list incomplete
+  L2    493    10.2.225 C3208 Error when writing parameters (->S-0-0423)
+  L2    493    10.2.226 C3209 Command execution impossible
+  L2    494    10.2.227 C3501 Acquisition velocity not allowed
+  L2    494    10.2.228 C3502 Motor encoder not available
+  L2    495    10.2.229 C3503 Optional encoder not available
+  L2    495    10.2.230 C3504 Measuring encoder not available
+  L2    496    10.2.231 C3505 No encoder selected
+  L2    496    10.2.232 C3506 Correction value table cannot be stored
+  L2    497    10.2.233 C3601 Motor not or not correctly connected
+  L2    497    10.2.234 C3602 Determined values invalid
+  L2    498    10.2.235 C3603 Device current limit too low
+  L2    498    10.2.236 C3604 Error when writing parameters (->S-0-0423)
+  L2    499    10.2.237 C3605 Motor turning
+  L2    499    10.2.238 C3606 Type of construction of motor not allowed
+  L2    500    10.2.239 C3607 Motor revolution/motion impeded
+  L2    500    10.2.240 C3608 Incorrect motor phases or rotational direction of encoder
+  L2    501    10.2.241 C3609 Incorrect number of pole pairs or number of encoder lines
+  L2    501    10.2.242 C3610 No encoder: Validation check impossible
+  L2    502    10.2.243 C3611 Test velocity not reached
+  L2    502    10.2.244 C3701 Error when manually unlocking the safety door
+  L2    503    10.2.245 C3901 Resurfacing of holding brake only possible with drive enable
+  L2    503    10.2.246 C3902 Error during resurfacing of holding brake
+  L2    504    10.2.247 C3903 Command execution impossible
+  L2    504    10.2.248 C4001 Error during safe homing procedure
+  L2    505    10.2.249 C4002 Incorrect distance of dedicated point channel 1-2
+  L2    506    10.2.250 C4101 Switching only possible without AF
+  L2    506    10.2.251 C4102 Switching only possible in parameter mode
+  L2    507    10.2.252 C4103 Preselect parameter set forbidden value
+  L2    507    10.2.253 C4104 Error during parameter set switching (->S-0-0423)
+  L2    507    10.2.254 C4201 Oscillation requires drive enable
+  L2    508    10.2.255 C4202 Oscillation command speed cannot be reached
+  L2    508    10.2.256 C4302 Distance home switch - reference mark erroneous
+  L2    509    10.2.257 C4304 Homing impossible with absolute encoder
+  L2    509    10.2.258 C4306 Reference mark not detected
+  L2    510    10.2.259 C4307 Reference cam input not assigned
+  L2    510    10.2.260 C4308 Pos. stop a.HW lim.switch not allowed f.modulo axes
+  L2    510    10.2.261 C4601 Error when writing parameters (->S-0-0423)
+  L2    511    10.2.262 C4701 Drive active, activation of easy startup impossible
+  L2    511    10.2.263 C4801 Cogging torque compensation: Measuring vel. too high
+  L2    512    10.2.264 C4802 Cogging torque compensation: Measuring vel.too low
+  L2    512    10.2.265 C4803 Cogging torque compensation: Inadmissible acceleration
+  L2    513    10.2.266 C4804 Cogging torque comp.: Err. when storing corr. val table
+  L2    513    10.2.267 C4805 Cogging torque comp.: Motor measuring system not homed
+  L2    514    10.2.268 C4901 PLC command error no. 1
+  L2    514    10.2.269 C4902 PLC command error no. 2
+  L2    514    10.2.270 C4903 PLC command error no. 3
+  L2    515    10.2.271 C4904 PLC command error no. 4
+  L2    515    10.2.272 C4910 PLC command timeout
+  L2    516    10.2.273 C5301 SERCOS III: Delay measurement failed
+  L2    516    10.2.274 C5401 PLC program not ready for retain data backup
+  L2    517    10.2.275 C5402 Error when writing data to the MMC
+  L2    517    10.2.276 C5501 PLC program not ready for loading retain data
+  L2    518    10.2.277 C5502 MMC not available or not OK
+  L2    518    10.2.278 C5503 PLC retain data do not match PLC program
+  L2    519    10.2.279 C5504 Unknown format in PLC retain file
+  L2    519    10.2.280 C5505 Invalid PLC retain data
+  L2    520    10.2.281 C5601 Command requires drive enable
+  L2    520    10.2.282 C5602 Axis blocked
+  L2    520    10.2.283 C5603 Timeout: Axis in motion
+  L2    521    10.2.284 C5801 Command Apply redundant holding brake not possible
+  L2    521    10.2.285 C5901 Comm. Resurfacing of red. holding brake only possible AF
+  L2    522    10.2.286 C5902 Error when resurfacing redundant holding brake
+  L2    522    10.2.287 C5903 Command execution impossible
+  L2    523    10.2.288 C6001 Measuring system unavailable
+  L2    523    10.2.289 C6002 Absolute evaluation of measuring system impossible
+  L2    524    10.2.290 C6003 Absolute encoder offset cannot be saved
+  L2    524    10.2.291 C6004 Command cannot be executed under drive enable
+  L2    524    10.2.292 C6101 Incorrect IP settings
+  L2    525    10.2.293 C6201 Command execution impossible
+  L2    526    10.2.294 C6401 reboot command impossible
+  L2    526    10.2.295 C6501 Error when writing backup data (backup memory)
+  L2    527    10.2.296 C6502 Error when reading backup data (device)
+  L2    528    10.2.297 C6503 Error when checking backup data (comparison)
+  L2    528    10.2.298 C6601 Error when reading backup data (backup memory)
+  L2    530    10.2.300 C6603 Error when writing comparative data (backup memory)
+  L2    531    10.2.301 C6604 Error when reading comparative data (device)
+  L2    531    10.2.302 C6605 Warning, restoration incomplete (device)
+  L2    532    10.2.303 C7001 CCD: Impossible to adjust slave addresses
+  L2    533    10.2.304 C7101 CCD: Impossible to close ring
+  L2    533    10.2.305 C7201 CCD: Impossible to apply I/O configuration
+  L2    534    10.2.306 C7401 CCD: Impossible to switch to phase 2
+  L2    534    10.2.307 C7501 CCD: Impossible to switch to phase 4
+  L2    535    10.2.308 C7601 Memory access impossible
+  L2    535    10.2.309 C7602 Slave access impossible
+  L1    537  11 Extended Diagnosis (P-0-3219)
+  L2    537    11.1 Displays C0254 to C0265
+  L2    539    11.2 Displays C0723 to C2109
+  L2    540    11.3 Displays C4001, C4002 and C6201
+  L2    541    11.4 Displays Exxx, E3107 and E3115
+  L2    541    11.5 Displays F3112 to F3135
+  L2    546    11.6 Display F3140
+  L2    549    11.7 Displays F3141 and F3142
+  L2    550    11.8 Displays F3144 to F3152
+  L2    553    11.9 Displays F7010 to F7022
+  L2    554    11.10 Displays F7030 to F7031
+  L2    555    11.11 Displays F7040 to F7043
+  L2    556    11.12 Displays F7050 to F7051
+  L2    558    11.13 Displays F8027 to F8135
+  L2    559    11.14 Display F8201
+  L1    561  12 Extended Diagnosis (P-0-3219) as of MPx07
+  L2    561    12.1 Displays C0254 to C0265
+  L2    563    12.2 Displays C0723 to C2109
+  L2    565    12.3 Displays C4001, C4002 and C6201
+  L2    565    12.4 Displays Exxx, E3107 and E3115
+  L2    566    12.5 Displays F3112 to F3135
+  L2    572    12.6 Display F3140
+  L2    575    12.7 Displays F3141 and F3142
+  L2    576    12.8 Displays F3144 to F3152
+  L2    578    12.9 Displays F7010 to F7022
+  L2    579    12.10 Displays F7030 to F7031
+  L2    581    12.11 Displays F7040 to F7043
+  L2    583    12.12 Displays F7050 to F7051
+  L2    585    12.13 Displays F8030 to F8135
+  L2    586    12.14 Display F8201
+  L2    589    13.2 Electronic Control System KCU
+  L2    591    14.2 Firmware Download
+  L2    591    14.3 Messages During Firmware Download
+  L2    591    14.4 FL:DL
+  L2    592    14.5 FL:ERASE
+  L2    592    14.6 FL: PROG
+  L2    592    14.7 FL: CKS
+  L2    592    14.8 FL:E ADR
+  L2    592    14.9 FL:E SEC
+  L2    592    14.10 FL:E FW
+  L2    593    14.11 FL:E LD
+  L2    593    14.12 FL:E SEQ
+  L2    594    14.16 FL:F ACC
+  L2    595    14.21 FL:F8120
+  L1    597  15 Notes for Machine Operators
+  L2    597    15.1 General Information
+  L2    597    15.2 Diagnosing Malfunction and Removing Errors
+  L2    598    15.3 Contacting the Service Department
+  L1    599  16 Notes for Installation Programmers
+  L2    599    16.1 How to Handle Command Errors
+  L2    601    16.2 How to Handle Errors
+  L2    603    16.3 How to Handle Warnings
